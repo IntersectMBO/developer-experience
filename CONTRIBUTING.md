@@ -202,8 +202,8 @@ Issues and PRs are triaged on a regular cadence — see [TRIAGE.md](TRIAGE.md) f
 ## Getting Help
 
 ### Questions and Support
-- **Discord**: First become a member at [Intersect](https://www.intersectmbo.org/) and register at [members.intersectmbo.org](https://members.intersectmbo.org/registration) to get voting rights, participate in governance decisions, and access our Discord community's #developer-experience channel. See our [Intersect Membership Guide](docs/intersect-membership-guide.md) for all benefits
-- **FAQs**: Check our **[Frequently Asked Questions](docs/faq.md)** for common answers.
+- **Discord**: First become a member at [Intersect](https://www.intersectmbo.org/) and register at [members.intersectmbo.org](https://members.intersectmbo.org/registration) to get voting rights, participate in governance decisions, and access our Discord community's #developer-experience channel. See our [Intersect Membership Guide](website/docs/intersect-membership-guide.md) for all benefits
+- **FAQs**: Check our **[Frequently Asked Questions](website/docs/faq.md)** for common answers.
 - **Issues**: Create an issue for bug reports or feature requests
 - **Discussions**: Use GitHub Discussions for questions and ideas
 
@@ -227,4 +227,4 @@ By contributing to this project, you agree that your contributions will be licen
 
 Thank you for helping make Cardano more accessible to developers worldwide! 🚀
 
-*For questions about contributing, first become a member at [Intersect](https://www.intersectmbo.org/) and register at [members.intersectmbo.org](https://members.intersectmbo.org/registration) to get voting rights and access to our Discord community's #developer-experience channel. See our [Intersect Membership Guide](docs/intersect-membership-guide.md) for all membership benefits.*
+*For questions about contributing, first become a member at [Intersect](https://www.intersectmbo.org/) and register at [members.intersectmbo.org](https://members.intersectmbo.org/registration) to get voting rights and access to our Discord community's #developer-experience channel. See our [Intersect Membership Guide](website/docs/intersect-membership-guide.md) for all membership benefits.*
