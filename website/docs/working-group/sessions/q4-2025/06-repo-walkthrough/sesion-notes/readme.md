@@ -287,7 +287,7 @@ Write documentation that helps future you, your team, and the community. Good do
 ### GitHub Repositories
 
 **Payment Subscription Smart Contract**  
-https://github.com/Anastasia-Labs/payment-subscription-sc  
+https://github.com/Anastasia-Labs/payment-subscription  
 *The complete Aiken smart contract code covered in this session*
 
 **What to explore:**
