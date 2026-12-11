@@ -55,8 +55,6 @@ The [`stale.yml`](.github/workflows/stale.yml) workflow enforces the inactivity 
 
 #301 and #343 through #364 are the open verification set. Each one names a different page, and each one says it is part of #301. They are not duplicates. They stay labelled `pinned` until a maintainer finishes that audit. `pinned` is already exempt from this job.
 
-#265 is still a good first issue, and it is the only open issue that already carries `stale`. A maintainer decides whether that tutorial stays open before the closer runs. The label is not that decision.
-
 ## Security scanning
 
 Two automated scanners run on this repository, and their findings are triaged in the same weekly session as issues and PRs:
