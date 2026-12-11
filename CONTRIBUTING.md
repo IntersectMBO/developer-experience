@@ -71,12 +71,11 @@ Thank you for your interest in contributing to the Cardano Developer Experience 
 docs/
 ├── how-to-guide/
 │   ├── beginner/                      # Beginner guides
-│   ├── intermediate/                  # Intermediate guides
-│   ├── advanced/                      # Advanced guides
+│   └── advanced/                      # Advanced guides
+├── guides/                            # Integration guides
 ├── tutorials/                         # Interactive tutorials
 ├── resources/
 │   ├── repositories.md                # Repository guides
-│   ├── tools.md                       # Tool documentation
 │   └── community.md                   # Community resources
 ├── working-group/                     # DevEx Working Group materials
 ├── intersect-membership-guide.md      # How to become a cardano community member
