@@ -47,7 +47,7 @@ Thank you for your interest in contributing to the Cardano Developer Experience 
 
 2. **Install Dependencies**
    ```bash
-   npm install
+   npm ci
    ```
 
 3. **Start Local Server**
@@ -71,12 +71,11 @@ Thank you for your interest in contributing to the Cardano Developer Experience 
 docs/
 ├── how-to-guide/
 │   ├── beginner/                      # Beginner guides
-│   ├── intermediate/                  # Intermediate guides
-│   ├── advanced/                      # Advanced guides
+│   └── advanced/                      # Advanced guides
+├── guides/                            # Integration guides
 ├── tutorials/                         # Interactive tutorials
 ├── resources/
 │   ├── repositories.md                # Repository guides
-│   ├── tools.md                       # Tool documentation
 │   └── community.md                   # Community resources
 ├── working-group/                     # DevEx Working Group materials
 ├── intersect-membership-guide.md      # How to become a cardano community member
@@ -128,27 +127,7 @@ docs/
 ### Pull Request Guidelines
 
 #### PR Description Template
-```markdown
-## Description
-Brief description of changes made.
-
-## Type of Change
-- [ ] Bug fix (non-breaking change which fixes an issue)
-- [ ] New feature (non-breaking change which adds functionality)
-- [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
-- [ ] Documentation update
-
-## Testing
-- [ ] I have tested these changes locally
-- [ ] I have checked for broken links
-- [ ] Code examples have been tested
-
-## Checklist
-- [ ] My code follows the style guidelines
-- [ ] I have performed a self-review
-- [ ] I have made corresponding changes to documentation
-- [ ] My changes generate no new warnings
-```
+GitHub fills in [the template](.github/pull_request_template.md) when you open a pull request. Keep the sections that fit your change.
 
 #### Review Process
 1. Automated checks will run on your PR
@@ -202,8 +181,8 @@ Issues and PRs are triaged on a regular cadence — see [TRIAGE.md](TRIAGE.md) f
 ## Getting Help
 
 ### Questions and Support
-- **Discord**: First become a member at [Intersect](https://www.intersectmbo.org/) and register at [members.intersectmbo.org](https://members.intersectmbo.org/registration) to get voting rights, participate in governance decisions, and access our Discord community's #developer-experience channel. See our [Intersect Membership Guide](docs/intersect-membership-guide.md) for all benefits
-- **FAQs**: Check our **[Frequently Asked Questions](docs/faq.md)** for common answers.
+- **Discord**: First become a member at [Intersect](https://www.intersectmbo.org/) and register at [members.intersectmbo.org](https://members.intersectmbo.org/registration) to get voting rights, participate in governance decisions, and access our Discord community's #developer-experience channel. See our [Intersect Membership Guide](website/docs/intersect-membership-guide.md) for all benefits
+- **FAQs**: Check our **[Frequently Asked Questions](website/docs/faq.md)** for common answers.
 - **Issues**: Create an issue for bug reports or feature requests
 - **Discussions**: Use GitHub Discussions for questions and ideas
 
@@ -227,4 +206,4 @@ By contributing to this project, you agree that your contributions will be licen
 
 Thank you for helping make Cardano more accessible to developers worldwide! 🚀
 
-*For questions about contributing, first become a member at [Intersect](https://www.intersectmbo.org/) and register at [members.intersectmbo.org](https://members.intersectmbo.org/registration) to get voting rights and access to our Discord community's #developer-experience channel. See our [Intersect Membership Guide](docs/intersect-membership-guide.md) for all membership benefits.*
+*For questions about contributing, first become a member at [Intersect](https://www.intersectmbo.org/) and register at [members.intersectmbo.org](https://members.intersectmbo.org/registration) to get voting rights and access to our Discord community's #developer-experience channel. See our [Intersect Membership Guide](website/docs/intersect-membership-guide.md) for all membership benefits.*
