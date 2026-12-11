@@ -1,5 +1,7 @@
 version: 2
 
+# Keep updates in groups. When a pull request for a single dependency is closed,
+# Dependabot stops proposing that release. It proposes grouped updates again.
 updates:
   - package-ecosystem: "npm"
     directory: "/website"
@@ -37,3 +39,7 @@ updates:
     labels:
       - "dependencies"
       - "ci"
+    groups:
+      actions:
+        patterns:
+          - "*"
