@@ -47,7 +47,7 @@ Thank you for your interest in contributing to the Cardano Developer Experience 
 
 2. **Install Dependencies**
    ```bash
-   npm install
+   npm ci
    ```
 
 3. **Start Local Server**
