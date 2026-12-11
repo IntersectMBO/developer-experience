@@ -64,10 +64,10 @@
   "overrides": {
     "css-what": "^8.1.0",
     "image-size": "file:vendor/image-size",
-    "qs": "6.16.1",
-    "serialize-javascript": "7.1.4",
-    "tinypool": "2.2.0",
-    "uuid": "11.1.1",
+    "qs": "^6.16.1",
+    "serialize-javascript": "^7.1.4",
+    "tinypool": "^2.2.0",
+    "uuid": "^11.1.1",
     "websocket-driver": "^0.8.3"
   }
 }
