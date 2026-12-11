@@ -209,7 +209,7 @@ Issues and PRs are triaged on a regular cadence — see [TRIAGE.md](TRIAGE.md) f
 
 ### Working Group
 - Join the Developer Experience Working Group
-- Attend weekly sessions for real-time collaboration
+- Attend the sessions for real-time collaboration
 - Contribute to session planning and content creation
 
 ## Recognition
