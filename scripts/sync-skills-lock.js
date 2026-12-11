@@ -50,8 +50,11 @@ function scanSkills() {
 
 function main() {
   let lock = { version: "1.0.0", skillsDirectory: ".agents/skills", skills: [] };
-  if (fs.existsSync(LOCK_FILE)) {
+  try {
     lock = JSON.parse(fs.readFileSync(LOCK_FILE, "utf8"));
+  } catch (error) {
+    // No lock file yet: start from the empty one above
+    if (error.code !== "ENOENT") throw error;
   }
 
   const scanned = scanSkills();
