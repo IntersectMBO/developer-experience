@@ -18,8 +18,7 @@
     "typecheck": "tsc",
     "audit": "npm audit",
     "audit:ci": "npm audit --omit=dev --audit-level=high",
-    "changelog": "node ../scripts/changelog-dates.js",
-    "postinstall": "patch-package"
+    "changelog": "node ../scripts/changelog-dates.js"
   },
   "dependencies": {
     "@docusaurus/core": "^3.10.2",
@@ -42,7 +41,6 @@
     "@types/node": "^26.6.6",
     "@types/react-dom": "^18.3.7",
     "dotenv": "^18.0.10",
-    "patch-package": "^8.0.0",
     "ts-node": "^10.9.2",
     "typescript": "~6.0.2"
   },
