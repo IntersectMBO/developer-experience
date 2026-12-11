@@ -2,31 +2,13 @@
 
 The Developer Experience (DevEx) Working Group is a collaborative initiative to onboard, support, and empower developers and contributors in the Cardano ecosystem.
 
-## Current Quarter: Q1 2026 (Jan-Mar)
+## Sessions
 
-**Theme: "Deepening Engagement"**
+Each quarter has its own page with the session plan, the notes, and the resources.
 
-Our focus for Q1 2026 is building upon the foundations laid in Q4, focusing on deeper engagement, intermediate skills, and community contributions.
+[**Browse the sessions by quarter →**](/docs/working-group/sessions/)
 
-## Structure
-
-### Current Quarter
-
-### [Q1 2026: Deepening Engagement](sessions/q1-2026/index.md)
-We focus on intermediate skills and community contributions.
-
-- **[Complete Plan](sessions/q1-2026/index.md)** - Detailed session plans and logistics
-- **All Sessions** - Sessions 7-12
-- **[Resources](sessions/q1-2026/index.md)** - Intermediate guides and resources
-
-## Previous Quarters
-
-### [Q4 2025: Laying the Foundations](sessions/q4-2025/index.md)
-Our inaugural quarterly initiative focused on creating a clear entry path for newcomers to the Cardano ecosystem.
-
-- **[Complete Plan](sessions/q4-2025/index.md)** - Detailed session plans
-- **All Sessions** - Sessions 1-6
-- **[Resources](sessions/q4-2025/02-dev-opportunities/resources.md)** - Troubleshooting guides and essential bookmarks
+New to Cardano? Start with the [troubleshooting guides and essential bookmarks](sessions/q4-2025/02-dev-opportunities/resources.md) from the first quarter.
 
 ## Getting Involved
 
@@ -114,4 +96,4 @@ This working group aims to create resources that the community adopts as the go-
 
 ---
 
-*For detailed session plans and learning objectives, see the [Q4 2025 folder](sessions/q4-2025/index.md)*
+*For detailed session plans and learning objectives, see the [sessions by quarter](/docs/working-group/sessions/)*
