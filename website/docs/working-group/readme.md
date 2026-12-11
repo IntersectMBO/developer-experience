@@ -55,18 +55,6 @@ With a strong background in full-stack and DevOps engineering, Emmanuel has been
 
 Passionate about open-source development, Emmanuel advocates for a inclusive, and well-documented developer experience helping make Cardano more accessible to builders around the world.
 
-## Goals for Q1 2026
-
-### Quantitative
-- Foster active participation in working groups
-- Deliver intermediate workshops (Wallet, Docs)
-- Showcase community stories
-
-### Qualitative
-- Deepen engagement
-- Facilitate support networks
-- Improve open source contributions
-
 ## Repository & Content Structure
 
 ### Repository Structure
@@ -74,13 +62,12 @@ All session materials are published in the `IntersectMBO/developer-experience` r
 
 ```
 working-group/
-├── sessions/
-│   ├── q4-2025/  (Oct-Dec 2025: Laying the Foundations)
-│   │   ├── 01-kickoff-orientation/
-│   │   ├── ...
-│   ├── q1-2026/  (Jan-Mar 2026: Deepening Engagement)
-│   │   ├── 07-contributing-intersect/
-│   │   ├── ...
+└── sessions/
+    └── <quarter>/             (for example q4-2026)
+        ├── index.md           (session plan)
+        └── <number>-<topic>/
+            ├── session-notes/
+            └── session-resources/
 ```
 
 ### Content Types
