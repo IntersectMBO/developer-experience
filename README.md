@@ -66,7 +66,7 @@ git clone https://github.com/IntersectMBO/developer-experience.git
 cd developer-experience/website
 
 # 2. Install dependencies (Node.js 22.23.4 or later required)
-npm install
+npm ci
 
 # 3. Start the development server with hot reload
 npm run start:dev

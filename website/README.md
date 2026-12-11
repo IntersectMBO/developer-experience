@@ -7,7 +7,7 @@ The website standardises on **npm** — it is the only package manager CI instal
 ### Installation
 
 ```
-$ npm install
+$ npm ci
 ```
 
 ### Local Development
