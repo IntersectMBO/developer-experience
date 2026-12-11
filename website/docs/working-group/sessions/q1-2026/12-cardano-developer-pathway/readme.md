@@ -42,7 +42,7 @@ Systems/backend background
   → Build block explorers, monitoring, or custom data pipelines
 ```
 
-**Resources**: [cardano-db-sync guide](../../../../how-to-guide/advanced/cardano-db-sync.md), [cardano-api guide](../../../../how-to-guide/advanced/cardano-api.md), [Yaci DevKit](../../../../how-to-guide/advanced/README.md), [Installing cardano-node](https://developers.cardano.org/docs/get-started/infrastructure/node/installing-cardano-node/), [Infrastructure overview](https://developers.cardano.org/docs/get-started/infrastructure/overview/), [Operate a Stake Pool](https://developers.cardano.org/docs/operate-a-stake-pool/)
+**Resources**: [cardano-db-sync guide](../../../../how-to-guide/advanced/cardano-db-sync.md), [cardano-api guide](../../../../how-to-guide/advanced/cardano-api.md), [Yaci DevKit](../../../../how-to-guide/advanced/README.md), [Installing cardano-node](https://developers.cardano.org/docs/get-started/infrastructure/node/installing-cardano-node/), [Infrastructure overview](https://developers.cardano.org/docs/get-started/infrastructure/overview/), [Operate a Stake Pool](https://developers.cardano.org/docs/operators/)
 
 ---
 

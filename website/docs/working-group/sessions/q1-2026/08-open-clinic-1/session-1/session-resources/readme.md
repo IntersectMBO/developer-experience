@@ -58,7 +58,7 @@ graph TD
 
 ```bash
 # 1. Install cardano-node (includes CLI)
-# See: https://docs.cardano.org/getting-started/installing-the-cardano-node
+# See: https://developers.cardano.org/docs/operators/node/installing-cardano-node/
 
 # 2. Generate policy keys
 cardano-cli address key-gen \
@@ -98,7 +98,7 @@ const tx = await lucid
   .complete();
 ```
 
-**Documentation:** [Lucid Docs](https://lucid.spacebudz.io/) | [GitHub](https://github.com/spacebudz/lucid)
+**Documentation:** [GitHub](https://github.com/spacebudz/lucid)
 
 #### Mesh SDK (5 minutes)
 
@@ -192,7 +192,7 @@ const lucid = await Lucid.new(
 ```javascript
 // Query UTXOs
 const response = await fetch(
-  "https://preview.koios.rest/api/v0/address_info",
+  "https://preview.koios.rest/api/v1/address_info",
   {
     method: "POST",
     body: JSON.stringify({ _addresses: ["addr1..."] })
@@ -227,9 +227,7 @@ Hands-on project to explore native token operations including minting, burning, 
 
 > **Note:** This repository will be updated with native token (NT) minting and burning examples. The repository is open source—feel free to clone, test, and contribute!
 
-<a href="https://github.com/danbaruka/cardano-demo-wallet-dashbord" target="_blank" rel="noopener noreferrer">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=danbaruka&repo=cardano-demo-wallet-dashbord&theme=default&hide_border=false" alt="GitHub repository card for danbaruka/cardano-demo-wallet-dashbord" />
-</a>
+**Repository**: [danbaruka/cardano-demo-wallet-dashbord](https://github.com/danbaruka/cardano-demo-wallet-dashbord)
 
 ---
 

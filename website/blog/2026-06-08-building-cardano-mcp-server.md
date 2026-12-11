@@ -254,7 +254,6 @@ Some governance metadata anchor URLs point to PDF documents, not CIP-100 JSON-LD
 ## Links
 
 - **Repository**: [github.com/lidonation/Cardano-mcp](https://github.com/lidonation/Cardano-mcp)
-- **Docs**: [cardano-mcp.dev](https://cardano-mcp.dev)
 - **Blockfrost**: [blockfrost.io](https://blockfrost.io)
 - **Koios API**: [api.koios.rest](https://api.koios.rest)
 - **CIP-1694 spec**: [github.com/cardano-foundation/CIPs/tree/master/CIP-1694](https://github.com/cardano-foundation/CIPs/tree/master/CIP-1694)

@@ -156,7 +156,7 @@ Opportunities for developers and those who want to build on or for Cardano.
 
    **How You Earn:** Block production rewards, transaction fees, delegation commissions
 
-   **Getting Started:** [developers.cardano.org/docs/operate-a-stake-pool](https://developers.cardano.org/docs/operate-a-stake-pool)
+   **Getting Started:** [developers.cardano.org/docs/operators](https://developers.cardano.org/docs/operators/)
 
 1. ### Core Protocol Development
 

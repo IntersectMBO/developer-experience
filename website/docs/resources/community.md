@@ -47,7 +47,7 @@ The best place for specific technical questions. Pro tip: search before you post
 **GitHub Discussions**  
 Share feedback, report issues, or suggest improvements:
 - [developer-experience](https://github.com/IntersectMBO/developer-experience/discussions) - Tell us what's working and what's not
-- Core repos also have discussions: [cardano-node](https://github.com/IntersectMBO/cardano-node/discussions), [plutus](https://github.com/IntersectMBO/plutus/discussions), [cardano-cli](https://github.com/IntersectMBO/cardano-cli/discussions)
+- Core repos also have discussions: [cardano-node](https://github.com/IntersectMBO/cardano-node/discussions), [plutus](https://github.com/IntersectMBO/plutus/discussions)
 
 **Live Support Sessions**
 - **Developer Experience Working Group** - Bi-weekly open forum. Schedule posted in Discord events. Join Intersect to gain access to the server.

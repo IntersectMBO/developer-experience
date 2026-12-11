@@ -149,9 +149,7 @@ Use wallet as a login mechanism with cryptographic message signing.
 
 Hands-on project demonstrating wallet connection, balance queries, and transaction management using Mesh SDK.
 
-<a href="https://github.com/danbaruka/cardano-demo-wallet-dashbord" target="_blank" rel="noopener noreferrer">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=danbaruka&repo=cardano-demo-wallet-dashbord&theme=default&hide_border=false" alt="GitHub repository card for danbaruka/cardano-demo-wallet-dashbord" />
-</a>
+**Repository**: [danbaruka/cardano-demo-wallet-dashbord](https://github.com/danbaruka/cardano-demo-wallet-dashbord)
 
 ---
 
