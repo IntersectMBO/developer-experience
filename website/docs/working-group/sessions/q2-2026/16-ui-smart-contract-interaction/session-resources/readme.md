@@ -13,7 +13,7 @@ Curated references for building UI apps that interact with Cardano validators (A
 - **CIP-30 (dApp connector / browser wallet API)**: [CIP-0030](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0030)
 - **CIPs repository (all specs)**: [cardano-foundation/CIPs](https://github.com/cardano-foundation/CIPs)
 - **Reference scripts (CIP-33)**: [CIP-0033](https://github.com/cardano-foundation/CIPs/blob/master/CIP-0033/README.md)
-- **Cardano Developer Portal (get started + integrate)**: [developers.cardano.org](https://developers.cardano.org/docs/get-started/)
+- **Cardano Developer Portal (get started + integrate)**: [developers.cardano.org](https://developers.cardano.org/docs/developers/)
 
 ## Smart contracts (on-chain)
 
