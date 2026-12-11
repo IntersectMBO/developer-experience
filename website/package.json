@@ -69,6 +69,7 @@
     "body-parser": "1.20.9",
     "browserslist": "4.28.7",
     "colord": "2.9.4",
+    "css-what": "^8.1.0",
     "fast-uri": "4.2.3",
     "follow-redirects": "1.16.3",
     "image-size": "file:vendor/image-size",
