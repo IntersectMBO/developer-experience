@@ -32,8 +32,7 @@
     "mermaid": "^12.3.0",
     "prism-react-renderer": "^2.3.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "image-size": "file:vendor/image-size"
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "^3.10.2",
@@ -63,7 +62,6 @@
   },
   "overrides": {
     "css-what": "^8.1.0",
-    "image-size": "file:vendor/image-size",
     "qs": "^6.16.1",
     "serialize-javascript": "^7.1.4",
     "tinypool": "^2.2.0",
