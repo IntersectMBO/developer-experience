@@ -16,6 +16,7 @@ on:
       - "**/yarn.lock"
       - "**/pnpm-lock.yaml"
       - ".github/workflows/pr-build-website.yml"
+      - ".nvmrc"
 
 permissions:
   contents: read
