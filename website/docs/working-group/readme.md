@@ -15,13 +15,13 @@ New to Cardano? Start with the [troubleshooting guides and essential bookmarks](
 ### Join the Working Group
 1. First become a member at [Intersect](https://www.intersectmbo.org/) and register at [members.intersectmbo.org](https://members.intersectmbo.org/registration) to get voting rights, participate in governance, and access our Discord community. Learn more in our [Intersect Membership Guide](../intersect-membership-guide.md)
 2. Introduce yourself in the Developer Experience channel
-3. Attend weekly working group sessions
+3. Attend the working group sessions
 4. **Check the FAQs**: Before asking questions, see if your answer is in our **[Frequently Asked Questions](../faq.md)**.
 5. Contribute to documentation and resources
 
 ### Session Schedule
-- **Cadence**: Weekly sessions
-- **Format**: Alternating morning/evening times for global participation
+- **Cadence**: Every two weeks
+- **Next session**: The [home page](/) shows its date, time, and link
 - **Duration**: 1 hour per session
 - **Recording**: All sessions recorded for asynchronous access
 
