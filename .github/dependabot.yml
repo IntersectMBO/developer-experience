@@ -18,6 +18,12 @@ updates:
         update-types:
           - "minor"
           - "patch"
+      react:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "@types/react"
+          - "@types/react-dom"
     ignore:
       - dependency-name: "ajv"
         versions: [">=7.0.0"]
