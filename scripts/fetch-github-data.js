@@ -63,24 +63,22 @@ async function fetchGitHubData() {
   let refreshed = false;
 
   // Preserve existing data if available
-  if (fs.existsSync(OUTPUT_FILE)) {
-    try {
-      const existing = JSON.parse(fs.readFileSync(OUTPUT_FILE, 'utf-8'));
-      if (existing.contributors && existing.contributors.length > 0) {
-        contributors = existing.contributors;
-      }
-      if (existing.stats) {
-        stats = existing.stats;
-      }
-      if (existing.repo) {
-        repo = existing.repo;
-      }
-      if (existing.updatedAt) {
-        updatedAt = existing.updatedAt;
-      }
-    } catch (e) {
-      // Ignore read errors
+  try {
+    const existing = JSON.parse(fs.readFileSync(OUTPUT_FILE, 'utf-8'));
+    if (existing.contributors && existing.contributors.length > 0) {
+      contributors = existing.contributors;
     }
+    if (existing.stats) {
+      stats = existing.stats;
+    }
+    if (existing.repo) {
+      repo = existing.repo;
+    }
+    if (existing.updatedAt) {
+      updatedAt = existing.updatedAt;
+    }
+  } catch (e) {
+    // No readable snapshot: keep the defaults above
   }
 
   try {
