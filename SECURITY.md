@@ -82,7 +82,7 @@ report security vulnerabilities to us.
 ## Contact Information
 
 To report a security vulnerability, please use [GitHub
-form](https://github.com/input-output-hk/mithril/security/advisories/new). Should you experience any issues reporting via GitHub or have other questions, Please contact security@intersectmbo.org.
+form](https://github.com/IntersectMBO/developer-experience/security/advisories/new). Should you experience any issues reporting via GitHub or have other questions, please contact [security@intersectmbo.org](mailto:security@intersectmbo.org).
 
 ## Revision of Policy
 
