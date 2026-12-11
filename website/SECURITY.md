@@ -23,35 +23,30 @@ npm run audit:ci
 2. Alerts fixed by the lockfile and overrides show as resolved after this branch is merged and Dependabot re-scans `main`.
 3. Do not use `npm audit fix --force`. It suggests downgrading Docusaurus, which is a breaking change.
 
-## 3. Pins in package.json
+## 3. Overrides in package.json
 
-Every pin lives in the `overrides` block of `package.json`. Notable pins after the November 2026 pass:
+An override stays only while an advisory needs it, and it is a range, not an exact version. An exact version stops npm from taking the next patch, so the audit fails again as soon as an advisory lands on it.
 
-| Package | Pinned version | Why |
+| Package | Override | Why npm cannot get there alone |
 | --- | --- | --- |
-| undici | 7.30.2 | Past the 7.x advisories that include 7.30.0, without jumping to undici 8 |
-| joi | 18.3.2 | Past 18.0.0-18.3.0 |
-| fast-uri | 4.2.3 | Past 4.0.0-4.2.2 |
-| body-parser | 1.20.9 | Past <1.20.9, staying on 1.x |
-| qs | 6.16.1 | Past <=6.16.0, staying inside body-parser's 6.16 line |
-| serialize-javascript | 7.1.4 | Past <7.1.3 |
-| follow-redirects | 1.16.3 | Past <=1.16.1 |
-| launch-editor | 2.14.2 | Past <=2.14.1 |
-| node-forge | 1.4.3 | Past <=1.4.0. The npm tree does not install it. The Yarn lock did |
-| minimatch | 11.0.7 | The advisory covers every 10.x release |
-| dompurify | 3.4.17 | Past <=3.4.15 |
-| brace-expansion | 5.0.12 | Past 4.0.0-5.0.11 |
-| image-size | `file:vendor/image-size` | Vendored 2.0.3 because npm 2.0.2 and below stay in the advisory range |
+| css-what | `^8.1.0` | css-select, cheerio-select and svgo ask for 6.x |
+| qs | `^6.16.1` | express asks for `~6.15.1` |
+| serialize-javascript | `^7.1.4` | copy-webpack-plugin and css-minimizer-webpack-plugin ask for 6.x |
+| tinypool | `^2.2.0` | @docusaurus/core asks for 1.x |
+| uuid | `^11.1.1` | sockjs asks for 8.x |
+| websocket-driver | `^0.8.3` | sockjs asks for 0.7.x |
 
-`postcss`, `shell-quote`, `ajv`, `js-yaml`, `webpack-dev-server`, `websocket-driver`, `katex`, and `tinypool` stay pinned as well. Read the `overrides` block in `package.json` for the full list.
+When a new advisory appears:
 
-Direct ranges moved with the open Dependabot pull requests: `mermaid` ^12.3.0, `dotenv` ^18.0.10, `@types/node` ^26.6.6.
+1. Run `npm audit fix`, without `--force`. It is enough whenever the parent range accepts the patched release.
+2. If it is not enough, add a caret override and a row in this table.
+3. Remove an override as soon as `npm audit` stays clean without it.
 
 ## 4. Residual finding
 
-`npm audit` has no high or moderate findings after this pass. The remaining low is `deepmerge` 4.3.1 (`GHSA-gcqx-w48m-w2h4`). That is the newest 4.x release, and `@svgr/plugin-svgo` requires `^4.3.1`, so there is no safe override. Revisit when a patched `deepmerge` release exists. Do not downgrade Docusaurus to chase a clean audit.
+None. `npm audit` reports 0 vulnerabilities after the December 2026 pass. The `deepmerge` advisory listed here before (`GHSA-gcqx-w48m-w2h4`) was withdrawn on 16 November 2026.
 
-## 5. After you change pins
+## 5. After you change an override
 
 ```bash
 cd website
@@ -71,4 +66,3 @@ These scan rows stay informational. They do not select the runtime:
 
 - `website/package-lock.json` stays lockfileVersion 3.
 - `website/package.json` declares no `packageManager`. CI installs with npm from `website/package-lock.json`.
-- `website/vendor/image-size` keeps `engines.node` of `>=16.x`. That range belongs to the vendored package.
