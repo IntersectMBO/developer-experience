@@ -32,7 +32,7 @@ A local build changes no tracked file. It reads the committed GitHub snapshot in
 
 ### Deployment
 
-Deployment is handled by the Deploy to GitHub Pages workflow (`.github/workflows/deploy.yml`), which runs on every push to `main` that touches `website/`. There is no manual deploy step — do not push to `gh-pages` by hand, as that bypasses the workflow.
+Deployment is handled by the Deploy to GitHub Pages workflow (`.github/workflows/deploy.yml`), which runs on every push to `main` that touches `website/` or `scripts/`. There is no manual deploy step — do not push to `gh-pages` by hand, as that bypasses the workflow.
 
 ### Security
 
