@@ -1,5 +1,10 @@
 {
   "label": "Sessions",
   "collapsible": true,
-  "collapsed": true
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "slug": "/working-group/sessions",
+    "description": "Session plans, notes, and resources, one page per quarter."
+  }
 }
