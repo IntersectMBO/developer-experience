@@ -164,7 +164,7 @@ developer-experience/
 
 ## Get Involved
 
-- **Meetings** — Join weekly DevEx working-group sessions via the [Intersect Event calendar](https://calendar.google.com/calendar/u/1?cid=Y19iMGMyODE3NWE2NTBkOGUwNzIwNTM2ZGU4OWE0NDMxMjFiYTcxYTVkMDgxYmRiOWU1NGRiZTU2NjI1NGY5ZGUwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20).
+- **Meetings** — Join the DevEx working-group sessions via the [Intersect Event calendar](https://calendar.google.com/calendar/u/1?cid=Y19iMGMyODE3NWE2NTBkOGUwNzIwNTM2ZGU4OWE0NDMxMjFiYTcxYTVkMDgxYmRiOWU1NGRiZTU2NjI1NGY5ZGUwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20).
 - **GitHub** — Report problems in [Issues](https://github.com/IntersectMBO/developer-experience/issues), propose fixes in [Pull Requests](https://github.com/IntersectMBO/developer-experience/pulls), and join [Discussions](https://github.com/IntersectMBO/developer-experience/discussions).
 - **Intersect membership** — [Become a member](https://members.intersectmbo.org/registration) to participate in governance and access the Discord community.
 - **Discord** — DevEx WG channel: [#developer-experience](https://discord.com/channels/1136727663583698984/1250047836339306526).

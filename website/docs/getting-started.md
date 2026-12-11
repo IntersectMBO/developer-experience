@@ -63,11 +63,9 @@ Built by the community, for the community. Join our working groups and help shap
 ### [Working Group](/docs/working-group/)
 - **[DevEx Working Group](/docs/working-group/)** - Developer Experience Working Group materials and session content
 
-## Current Focus: Q1 2026
+## Current Focus
 
-**Theme: "Deepening Engagement"**
-
-Our Developer Experience Working Group is running a 12-session program designed to:
+Our Developer Experience Working Group runs sessions every two weeks, designed to:
 
 - **Foster active participation** in working groups
 - **Deliver intermediate workshops** (Wallet, Docs)
@@ -75,7 +73,7 @@ Our Developer Experience Working Group is running a 12-session program designed 
 - **Provide live support** through open clinic sessions
 - **Foster contribution** to documentation and open source projects
 
-[**Join the Working Group →**](/docs/working-group/sessions/q1-2026/index.md)
+[**Join the Working Group →**](/docs/working-group/)
 
 ## Getting Help
 
@@ -86,7 +84,7 @@ Our Developer Experience Working Group is running a 12-session program designed 
 - **Stack Exchange**: Get technical help at [Cardano Stack Exchange](https://cardano.stackexchange.com)
 
 ### **Live Sessions**
-- **Weekly Working Group**: Interactive sessions with live Q&A and hands-on workshops
+- **Working Group**: Interactive sessions with live Q&A and hands-on workshops
 - **Open Clinics**: Dedicated troubleshooting sessions for common development issues
 - **Developer Spotlights**: Real stories from community members building on Cardano
 
@@ -112,7 +110,7 @@ This initiative is maintained by the **Developer Experience Working Group** with
 
 ## Our Goals
 
-By the end of Q1 2026, we aim to:
+We aim to:
 - **Foster active participation** in working groups
 - **Deliver intermediate workshops** (Wallet, Docs)
 - **Showcase community stories**
