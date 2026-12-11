@@ -52,7 +52,7 @@ Connect with the current cohort for mentorship, session planning, or contributio
 | Advocate | Interview | LinkedIn | Discord |
 | --- | --- | --- | --- |
 | Alex | [Watch](https://www.youtube.com/watch?v=U-cGNG3rzPg) | [Profile](https://www.linkedin.com/in/alex-seregin/) | `alexeusgr` |
-| Bernand | [Watch](https://www.youtube.com/watch?v=grbX5DAaW5Q) | [Profile](https://www.linkedin.com/in/bernard-sibanda-954563243/) | `wims5274` |
+| Bernard | [Watch](https://www.youtube.com/watch?v=grbX5DAaW5Q) | [Profile](https://www.linkedin.com/in/bernard-sibanda-954563243/) | `wims5274` |
 | Suganya | [Watch](https://www.youtube.com/watch?v=o8a6gTcE50w) | [Profile](https://www.linkedin.com/in/suganya-raju/) | `suganya1607` |
 | Udai | [Watch](https://www.youtube.com/watch?v=UDXshRpVA6M) | [Profile](https://www.linkedin.com/in/solanki/) | `thecoder0001` |
 
@@ -138,7 +138,7 @@ developer-experience/
 ├── website/                    # Docusaurus documentation site
 │   ├── docs/                   # Documentation content (Markdown / MDX)
 │   │   ├── getting-started.md  # Main onboarding guide
-│   │   ├── how-to-guide/       # Beginner, intermediate, and advanced guides
+│   │   ├── how-to-guide/       # Beginner and advanced guides
 │   │   ├── tutorials/          # Hands-on tutorials
 │   │   ├── resources/          # Tools, repos, and community links
 │   │   └── working-group/      # DevEx WG session materials
