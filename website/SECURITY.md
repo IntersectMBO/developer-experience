@@ -35,7 +35,6 @@ An override stays only while an advisory needs it, and it is a range, not an exa
 | tinypool | `^2.2.0` | @docusaurus/core asks for 1.x |
 | uuid | `^11.1.1` | sockjs asks for 8.x |
 | websocket-driver | `^0.8.3` | sockjs asks for 0.7.x |
-| image-size | `file:vendor/image-size` | Vendored 2.0.3 because npm 2.0.2 and below stay in the advisory range |
 
 When a new advisory appears:
 
@@ -67,4 +66,3 @@ These scan rows stay informational. They do not select the runtime:
 
 - `website/package-lock.json` stays lockfileVersion 3.
 - `website/package.json` declares no `packageManager`. CI installs with npm from `website/package-lock.json`.
-- `website/vendor/image-size` keeps `engines.node` of `>=16.x`. That range belongs to the vendored package.
