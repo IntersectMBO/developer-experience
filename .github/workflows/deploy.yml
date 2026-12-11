@@ -11,7 +11,7 @@ on:
       - main
     paths:
       - "website/**"
-      - "scripts/fetch-github-data.js"
+      - "scripts/**"
       - ".github/workflows/deploy.yml"
 
   workflow_dispatch:
