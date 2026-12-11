@@ -127,27 +127,7 @@ docs/
 ### Pull Request Guidelines
 
 #### PR Description Template
-```markdown
-## Description
-Brief description of changes made.
-
-## Type of Change
-- [ ] Bug fix (non-breaking change which fixes an issue)
-- [ ] New feature (non-breaking change which adds functionality)
-- [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
-- [ ] Documentation update
-
-## Testing
-- [ ] I have tested these changes locally
-- [ ] I have checked for broken links
-- [ ] Code examples have been tested
-
-## Checklist
-- [ ] My code follows the style guidelines
-- [ ] I have performed a self-review
-- [ ] I have made corresponding changes to documentation
-- [ ] My changes generate no new warnings
-```
+GitHub fills in [the template](.github/pull_request_template.md) when you open a pull request. Keep the sections that fit your change.
 
 #### Review Process
 1. Automated checks will run on your PR
