@@ -28,6 +28,8 @@ $ npm run build
 
 This command generates static content into the `build` directory and can be served using any static contents hosting service.
 
+A local build changes no tracked file. It reads the committed GitHub snapshot in `src/data/githubData.json`, and only CI refreshes that file. `src/data/sessions.json` changes only when a session is added or renamed, so commit it with the session.
+
 ### Deployment
 
 Deployment is handled by the Deploy to GitHub Pages workflow (`.github/workflows/deploy.yml`), which runs on every push to `main` that touches `website/`. There is no manual deploy step — do not push to `gh-pages` by hand, as that bypasses the workflow.
