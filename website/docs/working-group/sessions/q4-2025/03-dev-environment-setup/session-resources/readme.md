@@ -17,9 +17,7 @@ Hands-on project to explore a dashboard implementation for Cardano wallet activi
   - Review environment variables and configuration flows
   - Experiment with connecting to preview or preprod networks while following the session exercises
 
-<a href="https://github.com/danbaruka/cardano-demo-wallet-dashbord" target="_blank" rel="noopener noreferrer">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=danbaruka&repo=cardano-demo-wallet-dashbord&theme=default&hide_border=false" alt="GitHub repository card for danbaruka/cardano-demo-wallet-dashbord" />
-</a>
+**Repository**: [danbaruka/cardano-demo-wallet-dashbord](https://github.com/danbaruka/cardano-demo-wallet-dashbord)
 
 
 # Cardano cli demo
@@ -34,9 +32,7 @@ Hands-on project to explore a dashboard implementation for Cardano wallet activi
 - ✅ Send ADA on the testnet
 - ✅ Verify transactions on the blockchain
 
-<a href="https://github.com/Emmanuel-Tyty/cardano-cli-demo" target="_blank" rel="noopener noreferrer">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Emmanuel-Tyty&repo=cardano-cli-demo&theme=default&hide_border=false" alt="GitHub repository card for Emmanuel-Tyty/cardano-cli-demo" />
-</a>
+**Repository**: [Emmanuel-Tyty/cardano-cli-demo](https://github.com/Emmanuel-Tyty/cardano-cli-demo)
 
 
 ---

@@ -227,9 +227,7 @@ Hands-on project to explore native token operations including minting, burning, 
 
 > **Note:** This repository will be updated with native token (NT) minting and burning examples. The repository is open source—feel free to clone, test, and contribute!
 
-<a href="https://github.com/danbaruka/cardano-demo-wallet-dashbord" target="_blank" rel="noopener noreferrer">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=danbaruka&repo=cardano-demo-wallet-dashbord&theme=default&hide_border=false" alt="GitHub repository card for danbaruka/cardano-demo-wallet-dashbord" />
-</a>
+**Repository**: [danbaruka/cardano-demo-wallet-dashbord](https://github.com/danbaruka/cardano-demo-wallet-dashbord)
 
 ---
 
