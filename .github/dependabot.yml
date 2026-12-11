@@ -18,13 +18,6 @@ updates:
         update-types:
           - "minor"
           - "patch"
-      babel:
-        patterns:
-          - "@babel/*"
-      webpack:
-        patterns:
-          - "webpack"
-          - "webpack-*"
     ignore:
       - dependency-name: "ajv"
         versions: [">=7.0.0"]
