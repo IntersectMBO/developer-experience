@@ -5,6 +5,49 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+October 28 to December 18, 2026. Merged on `main` only; work still in review is listed in the maintainer reports.
+
+### Added
+
+* Builder-first landing page, with a new top bar, phone menu, footer and sessions section ([7b7a741](https://github.com/IntersectMBO/developer-experience/commit/7b7a741), [f6bf40e](https://github.com/IntersectMBO/developer-experience/commit/f6bf40e), [76fd691](https://github.com/IntersectMBO/developer-experience/commit/76fd691), [e94a32c](https://github.com/IntersectMBO/developer-experience/commit/e94a32c))
+* Session index generated from the session folders ([1f85764](https://github.com/IntersectMBO/developer-experience/commit/1f85764))
+* Tutorial: connect a CIP-30 wallet and send a first payment on preview ([997325a](https://github.com/IntersectMBO/developer-experience/commit/997325a), [73e5378](https://github.com/IntersectMBO/developer-experience/commit/73e5378))
+* Notable contributors page ([0b4a4ba](https://github.com/IntersectMBO/developer-experience/commit/0b4a4ba))
+* Flat sidebar rows that mark the open page ([02f1c0a](https://github.com/IntersectMBO/developer-experience/commit/02f1c0a))
+* Build fails on high-severity dependency advisories ([5a45aa5](https://github.com/IntersectMBO/developer-experience/commit/5a45aa5))
+* Architecture review and midpoint status update, December 2026 ([#448](https://github.com/IntersectMBO/developer-experience/pull/448))
+
+### Changed
+
+* Contributors and CI pinned to Node.js 22.23.4 ([4d00538](https://github.com/IntersectMBO/developer-experience/commit/4d00538), [973e54e](https://github.com/IntersectMBO/developer-experience/commit/973e54e), [b543bdc](https://github.com/IntersectMBO/developer-experience/commit/b543bdc), [1040484](https://github.com/IntersectMBO/developer-experience/commit/1040484))
+* `website/` uses npm only; the duplicate lockfiles are gone ([65a3cdf](https://github.com/IntersectMBO/developer-experience/commit/65a3cdf))
+* CodeQL also scans the GitHub Actions workflows, with the security-extended suite ([9d4f1eb](https://github.com/IntersectMBO/developer-experience/commit/9d4f1eb), [1113aea](https://github.com/IntersectMBO/developer-experience/commit/1113aea))
+* Stale job sees the whole open backlog ([973801b](https://github.com/IntersectMBO/developer-experience/commit/973801b))
+* Dependency overrides cut from 33 exact pins to 7 ranges, so patched releases install on their own ([#431](https://github.com/IntersectMBO/developer-experience/pull/431))
+
+### Fixed
+
+* All open npm audit findings and Dependabot alerts cleared; the Pages deploy works again after failing from 2 to 11 December ([#431](https://github.com/IntersectMBO/developer-experience/pull/431))
+* November dependency advisories ([3fbbd47](https://github.com/IntersectMBO/developer-experience/commit/3fbbd47), [707e701](https://github.com/IntersectMBO/developer-experience/commit/707e701), [c49b965](https://github.com/IntersectMBO/developer-experience/commit/c49b965), [bce53c1](https://github.com/IntersectMBO/developer-experience/commit/bce53c1), [5e7d6d5](https://github.com/IntersectMBO/developer-experience/commit/5e7d6d5), [8e3e24c](https://github.com/IntersectMBO/developer-experience/commit/8e3e24c))
+* Footer logo and social card URLs ([cd91949](https://github.com/IntersectMBO/developer-experience/commit/cd91949), [028400a](https://github.com/IntersectMBO/developer-experience/commit/028400a))
+* Discord server invites removed, third-party Discord links fixed ([5d5b829](https://github.com/IntersectMBO/developer-experience/commit/5d5b829), [0dd3138](https://github.com/IntersectMBO/developer-experience/commit/0dd3138))
+* Homepage keeps a card in section 04 when the series is paused ([a8ee56b](https://github.com/IntersectMBO/developer-experience/commit/a8ee56b))
+* Changelog script calls git without a shell, closing CodeQL alert 4 ([b827e60](https://github.com/IntersectMBO/developer-experience/commit/b827e60))
+
+### Documentation
+
+* Brand colour roles and design baseline corrected ([e48c8b7](https://github.com/IntersectMBO/developer-experience/commit/e48c8b7), [116dba5](https://github.com/IntersectMBO/developer-experience/commit/116dba5), [7e810b5](https://github.com/IntersectMBO/developer-experience/commit/7e810b5))
+* Triage guide describes the advisory gate ([ea2035e](https://github.com/IntersectMBO/developer-experience/commit/ea2035e))
+* Override rule and the December pass recorded in `website/SECURITY.md` ([23cf802](https://github.com/IntersectMBO/developer-experience/commit/23cf802))
+* Local devnet guide linked from Getting Started ([4ff15d1](https://github.com/IntersectMBO/developer-experience/commit/4ff15d1))
+* Maintainer progress reports for November ([0a19246](https://github.com/IntersectMBO/developer-experience/commit/0a19246), [5062272](https://github.com/IntersectMBO/developer-experience/commit/5062272))
+
+### Chore
+
+* Dependabot labels recreated when missing ([41082eb](https://github.com/IntersectMBO/developer-experience/commit/41082eb))
+
 ## [2.4.0] - 2026-10-28
 
 July-October 2026.
