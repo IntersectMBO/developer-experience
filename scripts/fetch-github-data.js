@@ -33,6 +33,13 @@ const ageInDays = (isoDate) => {
 };
 
 async function fetchGitHubData() {
+  // CI refreshes the snapshot for the deploy. A local build reads the committed
+  // one, so it works offline and leaves no modified file behind.
+  if (!process.env.CI) {
+    console.log('Local build: using the committed GitHub snapshot. Set CI=true to refresh it.');
+    return;
+  }
+
   console.log('Fetching GitHub repository data at build time...');
 
   const headers = {
