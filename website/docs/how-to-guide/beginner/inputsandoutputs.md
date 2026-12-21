@@ -3,6 +3,8 @@ sidebar_label: "Inputs and Outputs"
 sidebar_position: 1
 ---
 
+import GCScriptStudio from '@site/src/components/GCScriptStudio';
+
 # Inputs and Outputs
 
 The fundamental concepts to understand the EUTxO (Extended Unspent Transaction Output) model of Cardano is inputs and outputs. Understanding it is key to developing on Cardano.
@@ -66,6 +68,18 @@ Let’s map the vending machine analogy to Cardano transactions:
   - Creating new outputs (pick items or change).
 
   - Ensuring the total value of inputs equals the total value of outputs (plus fees).
+
+## Try It in Your Browser
+
+Build a real transaction and watch the vending machine at work. The example below is written in [GCScript](https://gamechangerfinance.github.io/gamechanger.wallet/), a JSON-based language that a browser wallet runs for you, on the **preprod testnet**. It pays 1 tADA to Alice and 1.5 tADA to Bob. Your wallet picks the inputs, the bills from your wallet, and adds one more output for your change.
+
+<GCScriptStudio example="inputs-and-outputs" />
+
+- **Run** opens [GameChanger Wallet](https://wallet.gamechanger.finance/), which shows the inputs, the outputs and the fee before you sign. The result includes a link to the transaction on a preprod explorer.
+- The wallet may add a small extra output that supports community and infrastructure providers; see its [earn page](https://wallet.gamechanger.finance/earn).
+- Alice and Bob are demo addresses: tADA sent to them does not come back.
+
+**Need test ADA?** Open a burner wallet on [preprod](https://wallet.gamechanger.finance/?networkTag=preprod) in a regular browser window; with a zero balance, the wallet offers an in-wallet airdrop. The [Cardano testnet faucet](https://docs.cardano.org/cardano-testnet/tools/faucet/) works too.
 
 ## Take the Quiz!
 
