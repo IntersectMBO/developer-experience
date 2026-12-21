@@ -3,6 +3,8 @@ sidebar_label: "Addresses"
 sidebar_position: 2
 ---
 
+import GCScriptStudio from '@site/src/components/GCScriptStudio';
+
 # Addresses
 
 Let's use the vending machine analogy to explain how Cardano addresses work, focusing on the payment and delegation credentials.
@@ -35,6 +37,15 @@ While the payment credentials control how to spend an output, delegation credent
 
     - how to **publish** a delegation certificate (e.g. to delegate stake to a stake pool);
     - how to **withdraw** rewards associated with the stake credentials.
+
+## Try It in Your Browser
+
+See the three parts of a real address without installing anything. The example below is written in [GCScript](https://gamechangerfinance.github.io/gamechanger.wallet/), a JSON-based language that a browser wallet runs for you. It reads the address your wallet is using on the **preprod testnet** and decodes its network, payment credential and delegation credential. Nothing is signed or sent.
+
+<GCScriptStudio example="addresses" height={480} />
+
+- **Run** opens [GameChanger Wallet](https://wallet.gamechanger.finance/) in a popup and shows the decoded address when it returns.
+- **Output** turns the script into a ready-to-use HTML, React or Express dApp.
 
 ## Take the Quiz!
 
