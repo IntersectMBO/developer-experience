@@ -28,7 +28,7 @@ $ npm run build
 
 This command generates static content into the `build` directory and can be served using any static contents hosting service.
 
-A local build changes no tracked file. It reads the committed GitHub snapshot in `src/data/githubData.json`, and only CI refreshes that file. `src/data/sessions.json` changes only when a session is added or renamed, so commit it with the session.
+A local build changes no tracked file. It reads the committed GitHub snapshot in `src/data/githubData.json`, and only CI refreshes that file. Run `CI=true npm run build` to refresh the snapshot on purpose. `src/data/sessions.json` changes only when a session is added or renamed, so commit it with the session.
 
 ### Deployment
 
