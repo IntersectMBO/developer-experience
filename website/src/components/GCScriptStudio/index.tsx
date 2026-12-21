@@ -68,8 +68,8 @@ export default function GCScriptStudio({ example, height = 560 }: GCScriptStudio
           title={`GCScript Studio: editable example ${examples[example].path}`}
           height={height}
           loading="lazy"
-          allow="fullscreen"
-          sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-downloads allow-forms"
+          allow="fullscreen; clipboard-write"
+          sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-downloads allow-forms allow-modals"
           referrerPolicy="no-referrer"
         />
       ) : (
