@@ -88,7 +88,7 @@ docs/
 
 #### Writing Style
 - Use clear, concise language
-- Write for your target audience (beginner/intermediate/advanced)
+- Write for your target audience (beginner/advanced)
 - Include practical examples where possible
 - Use active voice
 - Explain technical terms
