@@ -32,7 +32,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -46,7 +46,7 @@ jobs:
           fi
           echo "Only website/package-lock.json is tracked."
 
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           cache-dependency-path: ./website/package-lock.json
           node-version-file: .nvmrc
