@@ -11,8 +11,9 @@ on:
       - main
     paths:
       - "website/**"
-      - "scripts/fetch-github-data.js"
+      - "scripts/**"
       - ".github/workflows/deploy.yml"
+      - ".nvmrc"
 
   workflow_dispatch:
 
@@ -34,13 +35,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           cache-dependency-path: ./website/package-lock.json
-          node-version: 22.23.4
+          node-version-file: .nvmrc
           cache: npm
 
       - name: Install dependencies
@@ -53,7 +54,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload Build Artifact
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./website/build
 
