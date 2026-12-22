@@ -171,10 +171,6 @@ const config: Config = {
             to: "/docs/working-group/q1-2026/sessions/10-wallet-integration/session-1/recordings/",
           },
           {
-            from: "/docs/working-group/q1-2026/sessions/10-wallet-integration/Session-2/recordings/",
-            to: "/docs/working-group/q1-2026/sessions/10-wallet-integration/session-2/recordings/",
-          },
-          {
             // The folder was misspelled sesion-notes until 2026-11; the route comes
             // from the directory name, so the old URL is kept alive here. It points
             // at the slug route directly, so this stays one hop.
