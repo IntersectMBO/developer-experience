@@ -2,44 +2,26 @@
 
 The Developer Experience (DevEx) Working Group is a collaborative initiative to onboard, support, and empower developers and contributors in the Cardano ecosystem.
 
-## Current Quarter: Q1 2026 (Jan-Mar)
+## Sessions
 
-**Theme: "Deepening Engagement"**
+Each quarter has its own page with the session plan, the notes, and the resources.
 
-Our focus for Q1 2026 is building upon the foundations laid in Q4, focusing on deeper engagement, intermediate skills, and community contributions.
+[**Browse the sessions by quarter →**](/docs/working-group/sessions/)
 
-## Structure
-
-### Current Quarter
-
-### [Q1 2026: Deepening Engagement](sessions/q1-2026/index.md)
-We focus on intermediate skills and community contributions.
-
-- **[Complete Plan](sessions/q1-2026/index.md)** - Detailed session plans and logistics
-- **All Sessions** - Sessions 7-12
-- **[Resources](sessions/q1-2026/index.md)** - Intermediate guides and resources
-
-## Previous Quarters
-
-### [Q4 2025: Laying the Foundations](sessions/q4-2025/index.md)
-Our inaugural quarterly initiative focused on creating a clear entry path for newcomers to the Cardano ecosystem.
-
-- **[Complete Plan](sessions/q4-2025/index.md)** - Detailed session plans
-- **All Sessions** - Sessions 1-6
-- **[Resources](sessions/q4-2025/02-dev-opportunities/resources.md)** - Troubleshooting guides and essential bookmarks
+New to Cardano? Start with the [troubleshooting guides and essential bookmarks](sessions/q4-2025/02-dev-opportunities/resources.md) from the first quarter.
 
 ## Getting Involved
 
 ### Join the Working Group
 1. First become a member at [Intersect](https://www.intersectmbo.org/) and register at [members.intersectmbo.org](https://members.intersectmbo.org/registration) to get voting rights, participate in governance, and access our Discord community. Learn more in our [Intersect Membership Guide](../intersect-membership-guide.md)
 2. Introduce yourself in the Developer Experience channel
-3. Attend weekly working group sessions
+3. Attend the working group sessions
 4. **Check the FAQs**: Before asking questions, see if your answer is in our **[Frequently Asked Questions](../faq.md)**.
 5. Contribute to documentation and resources
 
 ### Session Schedule
-- **Cadence**: Weekly sessions
-- **Format**: Alternating morning/evening times for global participation
+- **Cadence**: Every two weeks
+- **Next session**: The [home page](/) shows its date, time, and link
 - **Duration**: 1 hour per session
 - **Recording**: All sessions recorded for asynchronous access
 
@@ -73,18 +55,6 @@ With a strong background in full-stack and DevOps engineering, Emmanuel has been
 
 Passionate about open-source development, Emmanuel advocates for a inclusive, and well-documented developer experience helping make Cardano more accessible to builders around the world.
 
-## Goals for Q1 2026
-
-### Quantitative
-- Foster active participation in working groups
-- Deliver intermediate workshops (Wallet, Docs)
-- Showcase community stories
-
-### Qualitative
-- Deepen engagement
-- Facilitate support networks
-- Improve open source contributions
-
 ## Repository & Content Structure
 
 ### Repository Structure
@@ -92,13 +62,12 @@ All session materials are published in the `IntersectMBO/developer-experience` r
 
 ```
 working-group/
-├── sessions/
-│   ├── q4-2025/  (Oct-Dec 2025: Laying the Foundations)
-│   │   ├── 01-kickoff-orientation/
-│   │   ├── ...
-│   ├── q1-2026/  (Jan-Mar 2026: Deepening Engagement)
-│   │   ├── 07-contributing-intersect/
-│   │   ├── ...
+└── sessions/
+    └── <quarter>/             (for example q4-2026)
+        ├── index.md           (session plan)
+        └── <number>-<topic>/
+            ├── session-notes/
+            └── session-resources/
 ```
 
 ### Content Types
@@ -114,4 +83,4 @@ This working group aims to create resources that the community adopts as the go-
 
 ---
 
-*For detailed session plans and learning objectives, see the [Q4 2025 folder](sessions/q4-2025/index.md)*
+*For detailed session plans and learning objectives, see the [sessions by quarter](/docs/working-group/sessions/)*

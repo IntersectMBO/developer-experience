@@ -11,7 +11,6 @@ Curated references for building and extending the Cardano MCP server: tool regis
 ## The Project
 
 - **Cardano MCP Repository**: [github.com/lidonation/Cardano-mcp](https://github.com/lidonation/Cardano-mcp)
-- **Cardano MCP Docs**: [cardano-mcp.dev](https://cardano-mcp.dev)
 
 ## Model Context Protocol
 

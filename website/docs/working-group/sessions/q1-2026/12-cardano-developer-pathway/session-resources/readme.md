@@ -33,10 +33,10 @@ Short reference for the pathway. For the diagrams, see [Session Notes](../sessio
 
 ## 3. Tracks (summary)
 
-- **Smart contracts** – Aiken (recommended), Plutus/Haskell, OpShin, Helios, Scalus, Plu-ts. Learn: [aiken-lang.org](https://aiken-lang.org), [Plutus Pioneer Program](https://iog.io/en/education), [Gimbalabs PBL](https://gimbalabs.com/pbl).
+- **Smart contracts** – Aiken (recommended), Plutus/Haskell, OpShin, Helios, Scalus, Plu-ts. Learn: [aiken-lang.org](https://aiken-lang.org), [Plutus Pioneer Program](https://docs.cardano.org/pioneer-programs/plutus-pioneers), [Gimbalabs PBL](https://plutuspbl.io/).
 - **Frontend dApp** – MeshJS, Lucid-evo, Blaze, Evolution SDK, CTL, PyCardano, Atlas. CIP-30 wallet API; wallets: Nami, Eternl, Lace, Flint. Learn: [meshjs.dev/guides](https://meshjs.dev/guides).
-- **Infrastructure** – Node + CLI → DB-Sync, Kupo, Scrolls, Oura → Ogmios, Blockfrost, Koios, Maestro → SPO. Learn: [cardano-course.gitbook.io](https://cardano-course.gitbook.io), [SPO guide](https://docs.cardano.org/operate-a-stake-pool).
-- **Finance / no-code (Marlowe)** – Marlowe Pioneer (7 wks), [Marlowe Playground](https://play.marlowe.iohk.io). Loans, escrow, options, swaps.
+- **Infrastructure** – Node + CLI → DB-Sync, Kupo, Scrolls, Oura → Ogmios, Blockfrost, Koios, Maestro → SPO. Learn: [cardano-course.gitbook.io](https://cardano-course.gitbook.io), [SPO guide](https://docs.cardano.org/stake-pool-operators/operating-a-stake-pool).
+- **Finance / no-code (Marlowe)** – Marlowe Pioneer (7 wks), [Marlowe Playground](https://playground.marlowe-lang.org). Loans, escrow, options, swaps.
 
 ---
 
@@ -87,7 +87,7 @@ Short reference for the pathway. For the diagrams, see [Session Notes](../sessio
 | DevOps/SRE | cardano-cli, Demeter, SPO guides | SPO, infra |
 | UI/UX | MeshJS starters, React, CIP-30 | dApp UX designer |
 | Finance, no-code | Marlowe Pioneer, Playground | DeFi product, Marlowe |
-| Solidity/EVM | Aiken, Lucid/Blaze, [eUTxO handbook](https://ucarecdn.com/06e4e3ac-a7ef-4a59-8b14-02e20a4e5c01/) | dApp dev (fastest path) |
+| Solidity/EVM | Aiken, Lucid/Blaze, [eUTxO handbook](https://ucarecdn.com/3da33f2f-73ac-4c9b-844b-f215dcce0628/EUTXOhandbook_for_EC.pdf) | dApp dev (fastest path) |
 
 ---
 
@@ -117,14 +117,14 @@ Curated links for nodes in the [Session Notes pathway diagram](../session-notes/
 ### Local devnet (fast iteration) {#pathway-local-devnet}
 
 - [Yaci DevKit](https://github.com/bloxbean/yaci-devkit) — local devnet and chain simulation
-- [cardano-testnet](https://github.com/IntersectMBO/cardano-testnet) — automated testnet environments
+- [cardano-testnet](https://github.com/IntersectMBO/cardano-node/tree/master/cardano-testnet) — automated testnet environments
 - [Ogmios](https://ogmios.dev) + [Kupo](https://cardanosolutions.github.io/kupo/) — node bridge and UTxO indexer for local or remote dev
 
 ### Transaction anatomy {#pathway-transaction-anatomy}
 
-- [Fees and min ADA (Cardano Docs)](https://docs.cardano.org/explore-cardano/cardano-architecture/working-with-cardano-node/cardano-cli/#calculate-the-minimum-utxo-of-an-output)
+- [Fees and min ADA (developer portal)](https://developers.cardano.org/docs/developers/curriculum/fundamentals/core-concepts/fees/)
 - [CIP-33 — Reference scripts](https://github.com/cardano-foundation/CIPs/blob/master/CIP-0033/README.md)
-- [Integrate Cardano — developer portal](https://developers.cardano.org/docs/get-started/)
+- [Integrate Cardano — developer portal](https://developers.cardano.org/docs/developers/)
 
 ### UTxO concurrency and patterns {#pathway-concurrency}
 
@@ -136,23 +136,23 @@ Curated links for nodes in the [Session Notes pathway diagram](../session-notes/
 
 - [CIPs](https://github.com/cardano-foundation/CIPs) — many specs use CDDL; helps when reading raw CBOR
 - [Plutus docs — common types](https://plutus.readthedocs.io/en/latest/) — datums, redeemers, and on-chain data
-- [Cardano developer portal — get started](https://developers.cardano.org/docs/get-started/)
+- [Cardano developer portal — get started](https://developers.cardano.org/docs/developers/)
 
 ### Wallet integration (depth) {#pathway-wallets}
 
 - [CIP-30 — dApp connector](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0030)
-- [CIP-95](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0095) · [CIP-62](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0062)
+- [CIP-95](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0095)
 - [MeshJS guides](https://meshjs.dev/guides)
 
 ### On-chain testing and tracing {#pathway-testing-debug}
 
 - [Aiken — tests](https://aiken-lang.org/language-tour/tests)
-- [Cardano CLI — transaction build & submit](https://docs.cardano.org/cardano-components/cardano-cli/) (includes evaluation workflows)
+- [Cardano CLI — transaction build & submit](https://cardano-course.gitbook.io/cardano-course/handbook/building-and-running-the-node/create-a-simple-transaction)
 - [Cardano testnets](https://docs.cardano.org/cardano-testnets/getting-started/)
 
 ### Bridges and cross-chain {#pathway-bridges}
 
-- [developers.cardano.org — integrations / listings](https://developers.cardano.org/docs/integrate-cardano/listings/)
+- [developers.cardano.org — exchange integrations](https://developers.cardano.org/docs/developers/exchange-integrations/)
 - [CIPs](https://github.com/cardano-foundation/CIPs) — follow cross-chain and bridge-related proposals as the ecosystem evolves
 
 ---

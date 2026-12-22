@@ -131,7 +131,6 @@ for (const quarterDir of listDirs(DOCS)) {
 sessions.sort((a, b) => b.sort - a.sort || Number(b.number || 0) - Number(a.number || 0));
 
 const payload = {
-  generatedAt: new Date().toISOString().slice(0, 10),
   total: sessions.length,
   sessions: sessions.map(({ number, title, quarter, href }) => ({ number, title, quarter, href })),
 };

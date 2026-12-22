@@ -29,7 +29,7 @@ export const CARDANO_TOOLS: CardanoTool[] = [
     stats: '~5× adoption growth in 2025 · node v10.5.3 compatible',
     links: [
       { label: 'Plutus docs', url: 'https://plutus.readthedocs.io' },
-      { label: 'Pioneer Program', url: 'https://iog.io/en/education/programs/plutus-pioneers-program/' },
+      { label: 'Pioneer Program', url: 'https://docs.cardano.org/pioneer-programs/plutus-pioneers' },
       { label: 'GitHub', url: 'https://github.com/IntersectMBO/plutus' },
     ],
   },
@@ -57,7 +57,7 @@ export const CARDANO_TOOLS: CardanoTool[] = [
       'Helios is a purpose-built DSL for Cardano with JavaScript-like syntax, making it accessible to frontend developers. It compiles entirely in the browser — no Haskell toolchain required. A VSCode extension is available, and the companion TypeScript SDK handles off-chain transaction building.',
     stats: 'Browser-native compiler · VSCode extension',
     links: [
-      { label: 'Helios book', url: 'https://www.hyperion-bt.org/helios-book/' },
+      { label: 'Language guide', url: 'https://helios-lang.io/docs/lang/intro' },
       { label: 'GitHub', url: 'https://github.com/hyperion-bt/helios' },
     ],
   },
@@ -86,8 +86,8 @@ export const CARDANO_TOOLS: CardanoTool[] = [
     stats: 'Visual Playground editor · 7-week Pioneer Program',
     links: [
       { label: 'Marlowe docs', url: 'https://marlowe.iohk.io' },
-      { label: 'Playground', url: 'https://play.marlowe.iohk.io' },
-      { label: 'Pioneer Program', url: 'https://iog.io/en/education/programs/marlowe-pioneers/' },
+      { label: 'Playground', url: 'https://playground.marlowe-lang.org' },
+      { label: 'Pioneer Program', url: 'https://github.com/input-output-hk/marlowe-pioneer-program' },
     ],
   },
   {
@@ -131,7 +131,7 @@ export const CARDANO_TOOLS: CardanoTool[] = [
       'Lucid Evolution (fork of the original Lucid) is maintained by Anastasia Labs and fully supports the Plomin (Chang 2) hard fork. It provides a flexible, composable transaction builder for TypeScript/JavaScript and is used in many production DeFi protocols. Fund 12 work delivered; Fund 13 maintenance ongoing.',
     stats: 'Plomin-ready · Anastasia Labs · production DeFi usage',
     links: [
-      { label: 'Docs', url: 'https://lucid-evolution.netlify.app' },
+      { label: 'Docs', url: 'https://anastasia-labs.github.io/lucid-evolution/' },
       { label: 'GitHub', url: 'https://github.com/Anastasia-Labs/lucid-evolution' },
     ],
   },
@@ -334,7 +334,7 @@ export const CARDANO_TOOLS: CardanoTool[] = [
       'KuberIDE is a browser-based IDE for writing and testing Plutus smart contracts without any local installation. It targets developers who want to experiment with Haskell/Plutus without setting up the full Haskell toolchain locally.',
     stats: 'Browser-native · no Haskell install required',
     links: [
-      { label: 'KuberIDE', url: 'https://ide.kuber.run' },
+      { label: 'KuberIDE', url: 'https://kuberide.com' },
     ],
   },
   {
@@ -349,7 +349,7 @@ export const CARDANO_TOOLS: CardanoTool[] = [
     links: [
       { label: 'Cardano Course', url: 'https://cardano-course.gitbook.io' },
       { label: 'Node releases', url: 'https://github.com/intersectmbo/cardano-node/releases' },
-      { label: 'SPO docs', url: 'https://developers.cardano.org/docs/operate-a-stake-pool/' },
+      { label: 'SPO docs', url: 'https://developers.cardano.org/docs/operators/' },
     ],
   },
   {
@@ -407,7 +407,7 @@ export const CARDANO_TOOLS: CardanoTool[] = [
     stats: 'Annual DevEx survey · tools directory · open-source',
     links: [
       { label: 'Developer Portal', url: 'https://developers.cardano.org' },
-      { label: 'Get started', url: 'https://developers.cardano.org/docs/get-started/' },
+      { label: 'Get started', url: 'https://developers.cardano.org/docs/developers/' },
     ],
   },
   {
@@ -510,7 +510,7 @@ export const CARDANO_TOOLS: CardanoTool[] = [
     stats: 'Elected CC Sept 2025 · 7 community members · fully decentralised',
     links: [
       { label: 'Intersect MBO', url: 'https://intersectmbo.org' },
-      { label: 'Working groups', url: 'https://intersectmbo.org/working-groups' },
+      { label: 'Committees', url: 'https://intersectmbo.org/intersect-committees/' },
       { label: 'CIPs', url: 'https://github.com/cardano-foundation/CIPs' },
     ],
   },
@@ -525,7 +525,7 @@ export const CARDANO_TOOLS: CardanoTool[] = [
     stats: 'Fund15: 761 proposals · transitioning to CF · $10k–$500k+ grants',
     links: [
       { label: 'Project Catalyst', url: 'https://projectcatalyst.io' },
-      { label: 'IdeaScale', url: 'https://cardano.ideascale.com' },
+      { label: 'Catalyst app', url: 'https://app.projectcatalyst.io' },
     ],
   },
   {

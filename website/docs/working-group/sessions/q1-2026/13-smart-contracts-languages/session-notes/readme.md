@@ -139,12 +139,12 @@ All Cardano smart contract languages compile to the same target: **UPLC** (Untyp
 
 For detailed instructions on how to compile smart contracts in each language, please refer to their official documentation:
 
-*   **Aiken**: [Aiken Language Guide - Modules](https://aiken-lang.org/language-guide/modules)
-*   **OpShin**: [OpShin Compilation Documentation](https://opshin.opshin.dev/docs/compilation)
+*   **Aiken**: [Aiken Language Tour - Modules](https://aiken-lang.org/language-tour/modules)
+*   **OpShin**: [OpShin Compilation Documentation](https://github.com/OpShin/opshin#compiling)
 *   **Plinth (Plutus Tx)**: [Plutus Tx Explanations](https://plutus.readthedocs.io/en/latest/explanations/plutus-tx.html)
-*   **Helios**: [Helios Language Guide](https://www.hyperion-bt.org/helios-book/)
+*   **Helios**: [Helios Language Guide](https://helios-lang.io/docs/lang/intro)
 *   **Plutarch**: [Plutarch Guide](https://github.com/Plutonomicon/plutarch-plutus)
-*   **Plu-ts**: [Plu-ts Documentation](https://pluts.harmoniclabs.tech/docs/intro)
+*   **Plu-ts**: [Plu-ts Documentation](https://www.harmoniclabs.tech/plu-ts-docs/)
 *   **Scalus**: [Scalus Documentation](https://github.com/nau/scalus)
 *   **Marlowe**: [Marlowe Documentation](https://docs.marlowe.iohk.io/docs/introduction)
 
@@ -177,10 +177,10 @@ You can test compiled contracts using the Cardano CLI to calculate script hashes
 - **Plinth**: [Official IOG Documentation](https://plutus.readthedocs.io/)
 - **Aiken**: [Official Aiken Guide](https://aiken-lang.org/)
 - **OpShin**: [OpShin Documentation](https://opshin.opshin.dev/)
-- **Helios**: [Helios Language Guide](https://www.hyperion-bt.org/helios-book/)
+- **Helios**: [Helios Language Guide](https://helios-lang.io/docs/lang/intro)
 - **Plutarch**: [Plutarch Guide](https://github.com/Plutonomicon/plutarch-plutus)
-- **Aiken Compilation**: [aiken-lang.org/language-guide/modules](https://aiken-lang.org/language-guide/modules)
-- **OpShin Compilation**: [opshin.opshin.dev/docs/compilation](https://opshin.opshin.dev/docs/)
+- **Aiken Compilation**: [aiken-lang.org/language-tour/modules](https://aiken-lang.org/language-tour/modules)
+- **OpShin Compilation**: [github.com/OpShin/opshin#compiling](https://github.com/OpShin/opshin#compiling)
 - **Plutus Compilation**: [plutus.readthedocs.io/en/latest/explanations/plutus-tx.html](https://plutus.readthedocs.io/en/latest/)
 - **UPLC Specification**: [plutus.readthedocs.io/en/latest/reference/plutus-core-spec.html](https://plutus.readthedocs.io/en/latest/)
 

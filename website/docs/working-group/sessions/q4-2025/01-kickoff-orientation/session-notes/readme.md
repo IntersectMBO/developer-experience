@@ -72,7 +72,7 @@ Welcome to the Cardano ecosystem! This guide provides a comprehensive map of whe
 | Repository                                                                       | Description                       | Why It Matters                                              |
 | -------------------------------------------------------------------------------- | --------------------------------- | ----------------------------------------------------------- |
 | [cardano-node-tests](https://github.com/IntersectMBO/cardano-node-tests)         | End-to-end tests for cardano-node | Ensures node reliability and catches regressions            |
-| [plutus-pioneer-program](https://github.com/IntersectMBO/plutus-pioneer-program) | Educational materials for Plutus  | Learn smart contract development through structured lessons |
+| [plutus-pioneer-program](https://github.com/input-output-hk/plutus-pioneer-program) | Educational materials for Plutus  | Learn smart contract development through structured lessons |
 
 ---
 
@@ -91,8 +91,8 @@ Welcome to the Cardano ecosystem! This guide provides a comprehensive map of whe
 ### Learning Paths
 
 - **Beginner**: Start with [Cardano Developer Portal](https://developers.cardano.org) → Complete basic tutorials → Explore testnet
-- **Smart Contract Developer**: Learn [Plutus Fundamentals](https://plutus.readthedocs.io) → Try [Aiken](https://aiken-lang.org/getting-started) → Build sample dApps
-- **Infrastructure/Node Operator**: Study [Node Setup Guide](https://developers.cardano.org/docs/operate-a-stake-pool/) → Understand consensus → Run testnet node
+- **Smart Contract Developer**: Learn [Plutus Fundamentals](https://plutus.readthedocs.io) → Try [Aiken](https://aiken-lang.org/fundamentals/getting-started) → Build sample dApps
+- **Infrastructure/Node Operator**: Study [Node Setup Guide](https://developers.cardano.org/docs/operators/) → Understand consensus → Run testnet node
 - **Frontend Developer**: Explore [Cardano Transaction Lib](https://github.com/Plutonomicon/cardano-transaction-lib) → Integrate with wallets → Build user interfaces
 
 ---
@@ -105,7 +105,7 @@ Welcome to the Cardano ecosystem! This guide provides a comprehensive map of whe
 | ----------------- | ---------------------------------------- | --------------------------------------------------------------------------------------------- |
 | **Docker Images** | Pre-configured Cardano environments      | `docker pull inputoutput/cardano-node`                                                        |
 | **Daedalus**      | Full node wallet for testing             | [daedaluswallet.io](https://daedaluswallet.io)                                                |
-| **cardano-node**  | Run local node for development           | [Installation Guide](https://developers.cardano.org/docs/get-started/installing-cardano-node) |
+| **cardano-node**  | Run local node for development           | [Installation Guide](https://developers.cardano.org/docs/operators/node/installing-cardano-node/) |
 | **cardano-cli**   | Command-line interaction with blockchain | Included with cardano-node                                                                    |
 
 ### Smart Contract Tooling
@@ -113,7 +113,7 @@ Welcome to the Cardano ecosystem! This guide provides a comprehensive map of whe
 | Tool                  | Purpose                                  | Get Started                                                            |
 | --------------------- | ---------------------------------------- | ---------------------------------------------------------------------- |
 | **Aiken**             | Modern smart contract development        | `cargo install aiken` → [aiken-lang.org](https://aiken-lang.org)       |
-| **Plutus Playground** | Browser-based Plutus IDE                 | [playground.plutus.iohkdev.io](https://playground.plutus.iohkdev.io)   |
+| **Plutus Playground** | Browser-based Plutus IDE                 | Retired, see [KuberIDE](https://kuberide.com)                          |
 | **Opshin**            | Python-based smart contracts             | [github.com/OpShin/opshin](https://github.com/OpShin/opshin)           |
 | **Helios**            | JavaScript-based smart contract language | [github.com/Hyperion-BT/Helios](https://github.com/Hyperion-BT/Helios) |
 
@@ -191,7 +191,7 @@ _Join working groups through the [Intersect portal](https://intersectmbo.org)_
 
 ### For Node Operators
 
-- [ ] Review [stake pool operator documentation](https://developers.cardano.org/docs/operate-a-stake-pool/)
+- [ ] Review [stake pool operator documentation](https://developers.cardano.org/docs/operators/)
 - [ ] Understand hardware and network requirements
 - [ ] Set up monitoring and alerting
 - [ ] Join the Cardano SPO community channels for peer support
