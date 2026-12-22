@@ -38,12 +38,6 @@ While the payment credentials control how to spend an output, delegation credent
     - how to **publish** a delegation certificate (e.g. to delegate stake to a stake pool);
     - how to **withdraw** rewards associated with the stake credentials.
 
-## Take the Quiz!
-
-Test your knowledge on Address in Cardano transactions by taking this quiz. Click the link below to get started:
-
-[Cardano Address Quiz](https://docs.google.com/forms/d/1s7LRH1GYGS4um0rPYZexMh6WaDAjIkBeszmtkJUs-Qk/edit)
-
 ## Try It in Your Browser
 
 See the three parts of a real address without installing anything. The example below is written in [GCScript](https://gamechangerfinance.github.io/gamechanger.wallet/), a JSON-based language that a browser wallet runs for you. It reads the address your wallet is using on the **preprod testnet** and decodes its network, payment credential and delegation credential. Nothing is signed or sent.
