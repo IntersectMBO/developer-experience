@@ -38,11 +38,11 @@ Not reviewed: [#404](https://github.com/IntersectMBO/developer-experience/pull/4
 
 ## 2. Technical debt
 
-**CI does not run the typecheck.** Both `pr-build-website.yml` and `deploy.yml` run `npm ci`, `npm run audit:ci` and `npm run build`, but not `npm run typecheck`. Dependabot's [#449](https://github.com/IntersectMBO/developer-experience/pull/449) (TypeScript 6 → 7) shows the gap: its build passes, but `tsc` fails with `TS5102` because `baseUrl` was removed in TypeScript 7. The setting also comes from `@docusaurus/tsconfig`, so it cannot be fixed locally. CI would show #449 as green. I recommended holding it until Docusaurus supports TypeScript 7.
+**CI does not run the typecheck.** Both `pr-build-website.yml` and `deploy.yml` run `npm ci`, `npm run audit:ci` and `npm run build`, but not `npm run typecheck`. Dependabot's [#449](https://github.com/IntersectMBO/developer-experience/pull/449) (TypeScript 6 → 7) shows the gap: its build passes, but `tsc` fails with `TS5102` because `baseUrl` was removed in TypeScript 7. The setting comes from `@docusaurus/tsconfig`. [#404](https://github.com/IntersectMBO/developer-experience/pull/404) fixes it by inlining those compiler options without `baseUrl`, and folds #449, #453 and #454 into one lockfile change; all three are now closed.
 
 **[#420](https://github.com/IntersectMBO/developer-experience/pull/420) needs a rebase.** Its base, `fix/tutorial-code-samples`, is out of date since [#418](https://github.com/IntersectMBO/developer-experience/pull/418) merged. It conflicts with `main` in `cip-30-wallet-connect-mesh.md` and `website/package-lock.json`.
 
-**TRIAGE.md still says "weekly".** [#443](https://github.com/IntersectMBO/developer-experience/pull/443) stops announcing weekly sessions, but TRIAGE.md still ties triage to weekly sessions (lines 9, 13, 62 and 96). I offered a follow-up on #443.
+**TRIAGE.md still says "weekly".** [#443](https://github.com/IntersectMBO/developer-experience/pull/443) stops announcing weekly sessions, but TRIAGE.md still ties triage to weekly sessions (lines 9, 13, 60 and 94). The follow-up is open as [#456](https://github.com/IntersectMBO/developer-experience/pull/456).
 
 **Debt PRs merged.** The nine PRs #432 to #440 each had an independent test and were known to merge together. All nine were merged on 21 December, a few hours after the reviews.
 
@@ -66,7 +66,7 @@ Disclosure: I contribute to GameChanger Finance.
 ## 4. Second half
 
 1. Keep the first review on each new PR within 48 hours, and run a weekly pass over issues and PRs.
-2. Follow up on the two findings: the #420 rebase with its author, and #449 held until Docusaurus supports TypeScript 7.
+2. Follow up on the #420 rebase with its author.
 3. Open an issue for a `typecheck` step in both build workflows, then a PR once a Developer Advocate agrees.
 4. Verify the Addresses and Inputs and Outputs how-tos ([#348](https://github.com/IntersectMBO/developer-experience/issues/348), [#349](https://github.com/IntersectMBO/developer-experience/issues/349)).
 5. Get #451 reviewed and apply the feedback.
