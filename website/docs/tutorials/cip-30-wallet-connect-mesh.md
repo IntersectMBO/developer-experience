@@ -1,5 +1,3 @@
-import GCScriptStudio from '@site/src/components/GCScriptStudio';
-
 # Build a Wallet Connection and Send Your First Payment
 
 Most Cardano front-end work now starts with a coding agent. The agent is usually good at the code and bad at one thing: knowing which generation of Mesh is current. Trained on a mix of tutorials and blog posts, it reaches for `BrowserWallet` and the `Transaction` class with complete confidence, and neither is what Mesh's docs teach today.
@@ -316,17 +314,6 @@ Expected: the status line ends at `Confirmed <txHash>`, and the explorer shows a
 You wired a coding agent to Mesh's documentation, then used it to build a page where a browser wallet connects, the app checks which network the wallet is on, reads the address and UTxOs, builds a 5 tADA payment with `MeshTxBuilder`, asks the wallet to sign, submits, and waits for confirmation.
 
 The pattern underneath is the one every Cardano dApp reuses: keys stay in the wallet, your app describes the change it wants, and a provider supplies the chain data. The new part is the division of labour. The agent writes most of the lines, and your job moves to the four facts it cannot know: which class is current, which call returns objects instead of CBOR, and whether the wallet it connected to is on the network you think it is.
-
-## Try It in Your Browser
-
-To compare, here is the same first payment with no wallet-connection code and no project to scaffold. It is written in [GCScript](https://gamechangerfinance.github.io/gamechanger.wallet/), a JSON-based language that the wallet runs for you: the wallet builds, signs and submits the transaction itself. It runs on the **preprod testnet**, not preview, and pays 1 tADA back to your own address.
-
-<GCScriptStudio example="first-payment" />
-
-- **Run** opens [GameChanger Wallet](https://wallet.gamechanger.finance/) in a popup; the result includes the transaction hash and a link to a preprod explorer.
-- **Output** generates a ready-to-use HTML, React or Express dApp from the script, a second starting point next to the Mesh page above.
-
-**Need test ADA?** Open a burner wallet on [preprod](https://wallet.gamechanger.finance/?networkTag=preprod) in a regular browser window; with a zero balance, the wallet offers an in-wallet airdrop. The [Cardano testnet faucet](https://docs.cardano.org/cardano-testnet/tools/faucet/) works too.
 
 ## Where to Go Next
 
