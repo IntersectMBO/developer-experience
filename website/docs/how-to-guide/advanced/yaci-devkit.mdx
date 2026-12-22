@@ -82,14 +82,18 @@ Pick **one** of the three distributions. Docker zip is the most common.
 
 ### Option A — Docker zip (recommended)
 
+The archive name carries the version. The [releases page](https://github.com/bloxbean/yaci-devkit/releases) lists newer ones.
+
 <Tabs groupId="os">
 <TabItem value="macos" label="macOS">
 
 ```bash
 cd ~
+VERSION=0.12.0
 curl -L -o yaci-devkit.zip \
-  https://github.com/bloxbean/yaci-devkit/releases/latest/download/yaci-devkit-docker.zip
-unzip yaci-devkit.zip -d yaci-devkit
+  https://github.com/bloxbean/yaci-devkit/releases/download/v$VERSION/yaci-devkit-$VERSION.zip
+unzip yaci-devkit.zip
+mv yaci-devkit-$VERSION yaci-devkit
 cd yaci-devkit
 chmod +x bin/devkit.sh
 ```
@@ -100,9 +104,11 @@ chmod +x bin/devkit.sh
 ```bash
 cd ~
 sudo apt-get install -y unzip curl
+VERSION=0.12.0
 curl -L -o yaci-devkit.zip \
-  https://github.com/bloxbean/yaci-devkit/releases/latest/download/yaci-devkit-docker.zip
-unzip yaci-devkit.zip -d yaci-devkit
+  https://github.com/bloxbean/yaci-devkit/releases/download/v$VERSION/yaci-devkit-$VERSION.zip
+unzip yaci-devkit.zip
+mv yaci-devkit-$VERSION yaci-devkit
 cd yaci-devkit
 chmod +x bin/devkit.sh
 ```
@@ -115,9 +121,11 @@ In the Ubuntu shell:
 ```bash
 cd ~
 sudo apt-get install -y unzip curl
+VERSION=0.12.0
 curl -L -o yaci-devkit.zip \
-  https://github.com/bloxbean/yaci-devkit/releases/latest/download/yaci-devkit-docker.zip
-unzip yaci-devkit.zip -d yaci-devkit
+  https://github.com/bloxbean/yaci-devkit/releases/download/v$VERSION/yaci-devkit-$VERSION.zip
+unzip yaci-devkit.zip
+mv yaci-devkit-$VERSION yaci-devkit
 cd yaci-devkit
 chmod +x bin/devkit.sh
 ```
@@ -439,7 +447,7 @@ Full Swagger docs: http://localhost:8080/swagger-ui/index.html.
 It exposes the minimum Blockfrost-compatible endpoints for tx building, so it drops in to:
 
 - **Cardano Client Lib (Java)** — Blockfrost backend pointed at `http://localhost:8080/api/v1/`
-- **MeshJS (JS/TS)** — [example](https://github.com/MeshJS/examples/blob/main/mesh/yaci-send-lovelace.ts)
+- **MeshJS (JS/TS)** — [example](https://github.com/MeshJS/examples/blob/main/run-standalone-files/yaci-send-lovelace.ts)
 - **Lucid Evolution** — Blockfrost provider with the same base URL
 
 ---

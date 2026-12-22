@@ -49,13 +49,11 @@ The [`stale.yml`](.github/workflows/stale.yml) workflow enforces the inactivity 
 
 - **Issues** are marked `stale` after **30 days** without activity and closed **14 days** later if still inactive.
 - **PRs** are marked `stale` after **21 days** without activity and closed **7 days** later if still inactive.
-- Items labelled `pinned` or `Security` are never marked stale.
+- Items labelled `pinned` or `Security` are never marked stale. Neither are pull requests labelled `dependencies`: Dependabot stops proposing a release once its pull request is closed.
 - Any comment or update resets the clock, and the next run removes the `stale` label. `remove-stale-when-updated` is set in the workflow so that behaviour is explicit.
-- One run processes up to **100** items. The action default is 30, which is smaller than the open set, so a daily run could skip issues or pull requests.
+- One run makes up to **100** GitHub API calls. A run that reaches the limit saves its position, and the next run resumes from there. The job needs `actions: write` to clear that position afterwards. If the log says `Error delete _state`, the permission is missing and the same items are skipped every day.
 
 #301 and #343 through #364 are the open verification set. Each one names a different page, and each one says it is part of #301. They are not duplicates. They stay labelled `pinned` until a maintainer finishes that audit. `pinned` is already exempt from this job.
-
-#265 is still a good first issue, and it is the only open issue that already carries `stale`. A maintainer decides whether that tutorial stays open before the closer runs. The label is not that decision.
 
 ## Security scanning
 

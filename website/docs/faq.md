@@ -35,9 +35,9 @@ Joining Intersect is the best way to get involved in governance and decision-mak
 <details>
 <summary>When are meetings?</summary>
 
-The **Developer Experience Working Group** holds weekly sessions. 
-- The schedule alternates between morning and evening slots to accommodate global time zones.
-- Use the **[Working Group Calendar](/docs/working-group/)** or check the `#developer-experience` channel in Discord for the specific time and link for this week's meeting.
+The **Developer Experience Working Group** meets every two weeks.
+- The [home page](/) shows the date, time, and link of the next session, with a button to add it to your calendar.
+- You can also ask in the `#developer-experience` channel in Discord.
 
 </details>
 

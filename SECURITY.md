@@ -9,7 +9,7 @@ The Cardano open source project (`IntersectMBO/developer-experience`) is committ
 ### Reporting a Vulnerability
 
 If you discover a security vulnerability in the Developer Experience repository, we encourage you to responsibly disclose it to us. To report a vulnerability, please use
-the [private reporting form on GitHub](https://github.com/input-output-hk/mithril/security/advisories/new) to draft a new _Security advisory_.
+the [private reporting form on GitHub](https://github.com/IntersectMBO/developer-experience/security/advisories/new) to draft a new _Security advisory_.
 
 Please include as much details as needed to clearly qualify the issue:
 
@@ -82,7 +82,7 @@ report security vulnerabilities to us.
 ## Contact Information
 
 To report a security vulnerability, please use [GitHub
-form](https://github.com/input-output-hk/mithril/security/advisories/new). Should you experience any issues reporting via GitHub or have other questions, Please contact security@intersectmbo.org.
+form](https://github.com/IntersectMBO/developer-experience/security/advisories/new). Should you experience any issues reporting via GitHub or have other questions, please contact [security@intersectmbo.org](mailto:security@intersectmbo.org).
 
 ## Revision of Policy
 

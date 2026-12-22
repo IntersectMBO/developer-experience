@@ -35,7 +35,6 @@ An override stays only while an advisory needs it, and it is a range, not an exa
 | tinypool | `^2.2.0` | @docusaurus/core asks for 1.x |
 | uuid | `^11.1.1` | sockjs asks for 8.x |
 | websocket-driver | `^0.8.3` | sockjs asks for 0.7.x |
-| image-size | `file:vendor/image-size` | Vendored 2.0.3 because npm 2.0.2 and below stay in the advisory range |
 
 When a new advisory appears:
 
@@ -59,12 +58,11 @@ Commit `package.json` and `package-lock.json` together. `website/package-lock.js
 
 ## 6. Node.js runtime
 
-GitHub Actions and `.nvmrc` pin Node.js 22.23.4. That release is the floor for the HTTP/2 fixes on the 22 line (`CVE-2026-56846`, `CVE-2026-56848`, first shipped in 22.23.2) and for the 21 October 2026 security release. A bare `22` is not enough: `actions/setup-node` can still install an older 22.x.
+The repository root `.nvmrc` pins Node.js 22.23.4, and both website workflows read it through `node-version-file`. That release is the floor for the HTTP/2 fixes on the 22 line (`CVE-2026-56846`, `CVE-2026-56848`, first shipped in 22.23.2) and for the 21 October 2026 security release. A bare `22` is not enough: `actions/setup-node` can still install an older 22.x.
 
-`engines.node` is `>=22.23.4`. That floor applies to local installs. The workflow `node-version` and `.nvmrc` choose the binary CI and `nvm use` actually run.
+`engines.node` is `>=22.23.4`. That floor applies to local installs. `.nvmrc` chooses the binary CI and `nvm use` actually run, so a new release is a one-line change to that file.
 
 These scan rows stay informational. They do not select the runtime:
 
 - `website/package-lock.json` stays lockfileVersion 3.
 - `website/package.json` declares no `packageManager`. CI installs with npm from `website/package-lock.json`.
-- `website/vendor/image-size` keeps `engines.node` of `>=16.x`. That range belongs to the vendored package.

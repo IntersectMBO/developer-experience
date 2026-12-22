@@ -28,7 +28,7 @@ The core of Cardano is implemented in Haskell across several tightly coupled rep
 
 When browsing issues, filter by the `good first issue` label to find tasks suitable for new contributors, or by `help wanted` for issues where the team is actively looking for outside input. You can also filter by area (e.g. `ledger`, `consensus`, `testing`) to narrow down to your domain of interest.
 
-> **Important distinction**: The [Plutus Pioneer Program](https://developers.cardano.org/docs/smart-contracts/plutus/) teaches you to write on-chain validators. It does not prepare you to contribute to `cardano-ledger` or `ouroboros-consensus`. These are different jobs. Completing the Plutus Pioneer Program is not a prerequisite here.
+> **Important distinction**: The [Plutus Pioneer Program](https://docs.cardano.org/pioneer-programs/plutus-pioneers) teaches you to write on-chain validators. It does not prepare you to contribute to `cardano-ledger` or `ouroboros-consensus`. These are different jobs. Completing the Plutus Pioneer Program is not a prerequisite here.
 
 ## Step 0: The Dependency Wall
 
@@ -102,8 +102,7 @@ Governance in Cardano operates at three distinct layers: don't conflate them:
 The Conway era modules in `cardano-ledger` are a good starting point for governance protocol work:
 - [`Cardano.Ledger.Conway.Rules`](https://github.com/IntersectMBO/cardano-ledger/tree/master/eras/conway/impl/src/Cardano/Ledger/Conway/Rules): the STS rules for governance
 - The Conway formal spec (linked above)
-- [Governance model](https://developers.cardano.org/docs/governance/cardano-governance/governance-model/) — how on-chain governance works end to end
-- [Governance actions](https://developers.cardano.org/docs/governance/cardano-governance/governance-actions/) — the types of actions the ledger can ratify
+- [Governance](https://developers.cardano.org/docs/developers/curriculum/staking-governance/governance/) — how on-chain governance works end to end, and the types of actions the ledger can ratify
 
 For governance participation and tooling, see the [Intersect Membership Guide](../../intersect-membership-guide.md).
 

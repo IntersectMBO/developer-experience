@@ -52,8 +52,8 @@ Pick one lane per project and standardize.
 
 - **VSCode Dev Containers spec**: [containers.dev](https://containers.dev)
 - **GitHub Codespaces**: [github.com/features/codespaces](https://github.com/features/codespaces)
-- **Aiken starter template**: [github.com/aiken-lang/aiken-starter-kit](https://github.com/aiken-lang/aiken-starter-kit)
-- **Cardano Starter Kit (community templates)**: [developers.cardano.org/docs/get-started/cardano-starter-kit](https://developers.cardano.org/docs/get-started/cardano-starter-kit/)
+- **Aiken starter project (`aiken new`)**: [aiken-lang.org/example--hello-world/basics](https://aiken-lang.org/example--hello-world/basics)
+- **Cardano templates (Cardano Foundation)**: [github.com/cardano-foundation/cardano-templates](https://github.com/cardano-foundation/cardano-templates)
 
 ## Standards referenced in the discussion
 

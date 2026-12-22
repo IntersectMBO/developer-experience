@@ -1,6 +1,9 @@
 # Claude Code
 .claude/
 
+# macOS
+.DS_Store
+
 # Logs
 logs
 *.log
@@ -77,10 +80,8 @@ web_modules/
 
 # dotenv environment variable files
 .env
-.env.development.local
-.env.test.local
-.env.production.local
-.env.local
+.env.*
+!.env.example
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -135,7 +136,3 @@ contributor-beginner/build/
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
-
-# Keep vendored image-size build (security patch)
-!website/vendor/image-size/dist/
-!website/vendor/image-size/dist/**
