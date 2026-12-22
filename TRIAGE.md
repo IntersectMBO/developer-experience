@@ -6,11 +6,11 @@ This document defines how issues and pull requests in this repository are triage
 
 | Activity | Frequency | When |
 | --- | --- | --- |
-| Triage new issues and PRs | Weekly | Ahead of each Developer Experience Working Group session |
+| Triage new issues and PRs | Every two weeks | Ahead of each Developer Experience Working Group session |
 | Review open PRs | Within 48 hours of submission | Rolling |
 | Revisit stale items | Monthly | First week of each month |
 
-Triage happens alongside the weekly working group sessions, so newly raised items are discussed while the group is already together.
+Triage happens alongside the working group sessions, so newly raised items are discussed while the group is already together.
 
 ## Triage checklist
 
@@ -57,7 +57,7 @@ The [`stale.yml`](.github/workflows/stale.yml) workflow enforces the inactivity 
 
 ## Security scanning
 
-Two automated scanners run on this repository, and their findings are triaged in the same weekly session as issues and PRs:
+Two automated scanners run on this repository, and their findings are triaged in the same working group session as issues and PRs:
 
 - **Dependabot** (`.github/dependabot.yml`) — checks npm dependencies in `website/` and the GitHub Actions used by the workflows, weekly on Mondays. Alerts and update PRs appear under **Security → Dependabot** and as `dependencies`-labelled PRs.
 - **CodeQL** (`.github/workflows/codeql.yml`) — static analysis (SAST) of the JavaScript/TypeScript sources and, via the `actions` language, of the workflow files under `.github/workflows/`, on every push and pull request to `main`, plus a weekly scheduled run on Mondays. Results appear under **Security → Code scanning**.
@@ -91,7 +91,7 @@ Not acceptable: dismissing an alert because fixing it is inconvenient, because t
 ## Roles
 
 - **Triagers**: Developer Advocates and the repository maintainers listed in [CODEOWNERS](CODEOWNERS).
-- **Escalation**: Scope or priority disagreements are resolved in the weekly working-group session.
+- **Escalation**: Scope or priority disagreements are resolved in the working-group session.
 
 ---
 
