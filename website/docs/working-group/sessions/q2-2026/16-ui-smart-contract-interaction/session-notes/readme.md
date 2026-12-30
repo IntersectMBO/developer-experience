@@ -25,7 +25,7 @@ The validator runs during tx validation. Your UI (plus SDKs/services) does the *
 
 ```mermaid
 flowchart LR
-  UI["UI App<br/>React / Vue / etc"] -->|CIP-30| Wallet["Browser wallet<br/>Lace / Eternl / Nami / ..."]
+  UI["UI App<br/>React / Vue / etc"] -->|CIP-30| Wallet["Browser wallet<br/>Lace / Eternl / Vespr / ..."]
   UI --> SDK["Tx builder SDK<br/>Lucid-evo / MeshJS / Blaze"]
   SDK --> Data["Chain data provider<br/>Blockfrost / Koios / Maestro<br/>+ optional indexer: Kupo"]
   SDK --> Eval["Tx evaluate / simulate<br/>Ogmios or provider API"]

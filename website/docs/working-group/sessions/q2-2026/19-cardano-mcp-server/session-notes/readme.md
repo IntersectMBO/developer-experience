@@ -248,7 +248,7 @@ Koios is free and usually fast, but under load response times can spike past 8 s
 ## What's next
 
 - **Testnet support** — set `CARDANO_NETWORK=preview` or `preprod` to target Preview / PreProd; API URLs switch automatically
-- **Transaction signing** — the `txbuilder` module produces unsigned CBOR; connecting a CIP-30 browser wallet (Lace, Eternl, Nami) closes the sign → submit loop
+- **Transaction signing** — the `txbuilder` module produces unsigned CBOR; connecting a CIP-30 browser wallet (Lace, Eternl, Vespr) closes the sign → submit loop
 - **Streaming governance feed** — Kupo's pattern-matching API can push new governance actions to a WebSocket endpoint in real time
 
 ---

@@ -44,7 +44,7 @@ The **Developer Experience Working Group** meets every two weeks.
 <details>
 <summary>Where can I ask questions and get help?</summary>
 
-- **Discord**: The `#developer-experience` channel lives in the Intersect Discord, which is open to [members](https://intersectmbo.org/membership).
+- **Discord**: The `#developer-experience` channel lives in the Intersect Discord, which is open to [members](https://members.intersectmbo.org/registration).
 - **Stack Exchange**: For technical Q&A: [cardano.stackexchange.com](https://cardano.stackexchange.com).
 - **Cardano Forum**: For discussions: [forum.cardano.org](https://forum.cardano.org).
 
@@ -137,4 +137,4 @@ Decisions are made through **Working Groups**, **Committees** (like the Technica
 ---
 
 ## Still have questions?
-If you didn't find your answer here, [open an issue](https://github.com/IntersectMBO/developer-experience/issues/new/choose) in this repository, or ask in the `#developer-experience` channel once you've [joined Intersect](https://intersectmbo.org/membership).
+If you didn't find your answer here, [open an issue](https://github.com/IntersectMBO/developer-experience/issues/new/choose) in this repository, or ask in the `#developer-experience` channel once you've [joined Intersect](https://members.intersectmbo.org/registration).

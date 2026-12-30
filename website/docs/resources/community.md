@@ -25,7 +25,7 @@ Discord is where most real-time conversations happen. Here's where to go dependi
 
 | Server | What It's For | Key Channels |
 |--------|---------------|--------------|
-| **Intersect** <br/>[join intersect](https://intersectmbo.org/membership) | Working groups, governance, developer experience | `#developer-experience` <br/>`#technical-working-groups` <br/>`#open-source-committee` |
+| **Intersect** <br/>[join intersect](https://members.intersectmbo.org/registration) | Working groups, governance, developer experience | `#developer-experience` <br/>`#technical-working-groups` <br/>`#open-source-committee` |
 | **IOG Technical** <br/>[iohk.io/community](https://iohk.io/en/community/) | Core infrastructure deep-dives | Node ops, consensus, networking |
 
 ## Forums

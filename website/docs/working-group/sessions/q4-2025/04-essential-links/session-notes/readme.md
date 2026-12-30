@@ -281,7 +281,7 @@ Where to go when you need help or want to connect with other builders.
 *Focus:* Direct connection to IOG developers  
 *Good for:* Core protocol questions
 
-**Intersect MBO** - [Join as a member](https://intersectmbo.org/membership) to get server access  
+**Intersect MBO** - [Join as a member](https://members.intersectmbo.org/registration) to get server access  
 *Focus:* Contributing to Cardano's open-source development  
 *Channels:* developer-experience, technical-steering-committee, open-source-committee
 

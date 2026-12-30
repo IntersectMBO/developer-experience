@@ -235,12 +235,9 @@ npm install @cardano-foundation/cardano-connect-with-wallet
 
 | Wallet | Developer | Network Support | <abbr title="Cardano Improvement Proposal 30 - Standard API for dApps to communicate with wallets">CIP-30</abbr> |
 |--------|-----------|----------------|--------|
-| **Nami** | Community | Mainnet, Testnet | ✅ |
 | **Eternl** | Community | Mainnet, Testnet | ✅ |
 | **Lace** | IOG | Mainnet, Testnet | ✅ |
-| **Flint** | Community | Mainnet, Testnet | ✅ |
 | **Typhon** | Community | Mainnet, Testnet | ✅ |
-| **Yoroi** | Emurgo | Mainnet, Testnet | ✅ |
 | **Gero** | Community | Mainnet, Testnet | ✅ |
 | **NuFi** | Community | Mainnet, Testnet | ✅ |
 | **Vespr** | Community | Mainnet, Testnet | ✅ |
