@@ -34,7 +34,7 @@ Short reference for the pathway. For the diagrams, see [Session Notes](../sessio
 ## 3. Tracks (summary)
 
 - **Smart contracts** – Aiken (recommended), Plutus/Haskell, OpShin, Helios, Scalus, Plu-ts. Learn: [aiken-lang.org](https://aiken-lang.org), [Plutus Pioneer Program](https://docs.cardano.org/pioneer-programs/plutus-pioneers), [Gimbalabs PBL](https://plutuspbl.io/).
-- **Frontend dApp** – MeshJS, Lucid-evo, Blaze, Evolution SDK, CTL, PyCardano, Atlas. CIP-30 wallet API; wallets: Nami, Eternl, Lace, Flint. Learn: [meshjs.dev/guides](https://meshjs.dev/guides).
+- **Frontend dApp** – MeshJS, Lucid-evo, Blaze, Evolution SDK, CTL, PyCardano, Atlas. CIP-30 wallet API; wallets: Eternl, Lace, Typhon, Vespr. Learn: [meshjs.dev/guides](https://meshjs.dev/guides).
 - **Infrastructure** – Node + CLI → DB-Sync, Kupo, Scrolls, Oura → Ogmios, Blockfrost, Koios, Maestro → SPO. Learn: [cardano-course.gitbook.io](https://cardano-course.gitbook.io), [SPO guide](https://docs.cardano.org/stake-pool-operators/operating-a-stake-pool).
 - **Finance / no-code (Marlowe)** – Marlowe Pioneer (7 wks), [Marlowe Playground](https://playground.marlowe-lang.org). Loans, escrow, options, swaps.
 

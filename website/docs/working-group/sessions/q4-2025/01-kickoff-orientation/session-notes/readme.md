@@ -103,7 +103,7 @@ Welcome to the Cardano ecosystem! This guide provides a comprehensive map of whe
 
 | Tool              | Purpose                                  | Installation                                                                                  |
 | ----------------- | ---------------------------------------- | --------------------------------------------------------------------------------------------- |
-| **Docker Images** | Pre-configured Cardano environments      | `docker pull inputoutput/cardano-node`                                                        |
+| **Docker Images** | Pre-configured Cardano environments      | `docker pull ghcr.io/intersectmbo/cardano-node:12.0.1`                                        |
 | **Daedalus**      | Full node wallet for testing             | [daedaluswallet.io](https://daedaluswallet.io)                                                |
 | **cardano-node**  | Run local node for development           | [Installation Guide](https://developers.cardano.org/docs/operators/node/installing-cardano-node/) |
 | **cardano-cli**   | Command-line interaction with blockchain | Included with cardano-node                                                                    |

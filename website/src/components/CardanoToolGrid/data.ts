@@ -582,17 +582,4 @@ export const CARDANO_TOOLS: CardanoTool[] = [
       { label: 'Vespr site', url: 'https://vespr.xyz' },
     ],
   },
-  {
-    id: 'NAMI',
-    name: 'Nami',
-    tagline: 'Pioneer browser wallet · CIP-30',
-    category: 'wallet',
-    status: 'active',
-    description:
-      'Nami was one of the first Cardano browser wallets to implement CIP-30, helping establish the standard. It remains widely used and is frequently referenced in tutorials and SDK documentation as the baseline wallet integration target.',
-    stats: 'CIP-30 pioneer · browser extension · widely documented',
-    links: [
-      { label: 'Nami site', url: 'https://namiwallet.io' },
-    ],
-  },
 ];

@@ -447,7 +447,7 @@ After confirmation, the next payment starts again at **Read** with updated UTxOs
 - [ ] Create a free Blockfrost **Preview** project at [blockfrost.io](https://blockfrost.io)
 - [ ] Fund a test address from the [Preview faucet](https://docs.cardano.org/cardano-testnets/tools/faucet)
 - [ ] Call `GET /addresses/{address}/utxos` and sum lovelace manually
-- [ ] Send a small amount with a wallet (Eternl, Lace, or Nami on Preview)
+- [ ] Send a small amount with a wallet (Eternl, Lace, or Vespr on Preview)
 - [ ] Poll `GET /txs/{hash}` until `block` is not null
 - [ ] Call `GET /txs/{hash}/utxos` and verify inputs match outputs plus fee
 

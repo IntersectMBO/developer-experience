@@ -217,7 +217,7 @@ We are actively working on different initiatives to support students participati
 
 ## NEXT STEPS
 
-1. **[Join Intersect](https://intersectmbo.org/membership)**
+1. **[Join Intersect](https://members.intersectmbo.org/registration)**
 
    - Connect with the community
    - Attend working group meetings

@@ -75,7 +75,7 @@ Across the Discord, you will also find active discussions running under the **Pr
 
 Don't wait for an invitation. Take these exact steps right now:
 
-1. **[Join Intersect](https://intersectmbo.org/membership)** first (if you aren't a member) to unlock access to the Discord channels.
+1. **[Join Intersect](https://members.intersectmbo.org/registration)** first (if you aren't a member) to unlock access to the Discord channels.
 2. **Hop into the Discord** and locate the Committee category that matches your passion.
 3. **Introduce yourself** in the chat. Tell us what you're working on and what you want to learn.
 4. **Join a Working Group call**. Just listen the first time if you want.

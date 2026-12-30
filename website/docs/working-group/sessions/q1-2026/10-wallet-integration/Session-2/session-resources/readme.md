@@ -102,12 +102,9 @@ await connect('eternl');
 
 | Wallet | Developer | Features |
 |--------|-----------|----------|
-| **Nami** | Community | Light wallet, CIP-30 support |
 | **Eternl** | Community | Multi-platform, advanced features |
 | **Lace** | IOG | Official IOG wallet, dApp connector |
-| **Flint** | Community | Browser extension |
 | **Typhon** | Community | Browser extension |
-| **Yoroi** | Emurgo | Browser & mobile |
 | **Gero** | Community | Browser extension |
 | **NuFi** | Community | Browser extension |
 | **Vespr** | Community | Browser extension |
