@@ -18,7 +18,8 @@ Edit the amount:
 ```jsx live
 function Lovelace() {
   const [ada, setAda] = React.useState(1.5);
-  const lovelace = Math.round(ada * 1e6);
+  // Shared helper from src/utils/cardano.ts, available in every live block.
+  const lovelace = adaToLovelace(ada);
 
   return (
     <div style={{ fontSize: 14, lineHeight: 1.9 }}>
@@ -56,12 +57,10 @@ function Unit() {
   );
   const [name, setName] = React.useState('TOKEN');
 
-  const hex = [...new TextEncoder().encode(name)]
-    .map((b) => b.toString(16).padStart(2, '0'))
-    .join('');
-  const unit = policyId + hex;
+  const hex = utf8ToHex(name);
+  const unit = assetUnit(policyId, name);
 
-  const policyOk = /^[0-9a-fA-F]{56}$/.test(policyId);
+  const policyOk = isValidPolicyId(policyId);
 
   return (
     <div style={{ fontSize: 14, lineHeight: 1.9 }}>
@@ -107,36 +106,9 @@ A Shelley address is bech32: a human-readable prefix, a `1` separator, then the 
 ```jsx live
 function AddressInspector() {
   const [addr, setAddr] = React.useState('addr_test1qzlwg5c3mpr0cz5td0rvr5rvcgf02al05cqgd2wzv7pud6chpzk4elx4jh2f7xtftjrdxddr88wg6sfszu8r3gktpjtqrr00q9');
-  const CHARSET = 'qpzry9x8gf2tvdw0s3jn54khce6mua7l';
-
-  // The separator is the first "1"; the bech32 data alphabet has no "1" in it.
-  const cut = addr.indexOf('1');
-  const hrp = cut > 0 ? addr.slice(0, cut) : '';
-  const data = cut > 0 ? addr.slice(cut + 1) : '';
-  const first = CHARSET.indexOf(data[0]);
-  const type = first >= 0 ? first >> 1 : -1;
-
-  const network = hrp.endsWith('_test')
-    ? 'testnet (preview or preprod)'
-    : hrp.startsWith('addr') || hrp.startsWith('stake')
-      ? 'mainnet'
-      : 'unknown';
-
-  const kinds = {
-    0: 'base address, key payment credential',
-    1: 'base address, script payment credential',
-    2: 'base address, key payment credential',
-    3: 'base address, script payment credential',
-    4: 'pointer address, key payment credential',
-    5: 'pointer address, script payment credential',
-    6: 'enterprise address, key payment credential',
-    7: 'enterprise address, script payment credential',
-    14: 'reward (stake) address, key credential',
-    15: 'reward (stake) address, script credential',
-  };
-
-  const kind = kinds[type] || 'not a Shelley address';
-  const looksByron = /^(DdzFF|Ae2|Ae2td)/.test(addr);
+  const { prefix, network, kind, isByron } = inspectAddress(addr);
+  const networkLabel =
+    network === 'testnet' ? 'testnet (preview or preprod)' : network;
 
   return (
     <div style={{ fontSize: 14, lineHeight: 1.9 }}>
@@ -152,15 +124,15 @@ function AddressInspector() {
         <tbody>
           <tr>
             <td style={{ paddingRight: 14 }}>prefix</td>
-            <td><code>{hrp || '(none)'}</code></td>
+            <td><code>{prefix || '(none)'}</code></td>
           </tr>
           <tr>
             <td style={{ paddingRight: 14 }}>network</td>
-            <td style={{ fontWeight: 600 }}>{looksByron ? 'Byron, base58' : network}</td>
+            <td style={{ fontWeight: 600 }}>{isByron ? 'Byron, base58' : networkLabel}</td>
           </tr>
           <tr>
             <td style={{ paddingRight: 14 }}>kind</td>
-            <td>{looksByron ? 'legacy address, no bech32 prefix' : kind}</td>
+            <td>{kind}</td>
           </tr>
         </tbody>
       </table>

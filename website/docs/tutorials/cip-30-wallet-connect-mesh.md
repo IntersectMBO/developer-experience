@@ -204,24 +204,24 @@ function PreflightCalculator() {
   const [assetName, setAssetName] = React.useState('TOKEN');
   const [address, setAddress] = React.useState('addr_test1vqh');
 
+  // Shared helpers from src/utils/cardano.ts, available in every live block.
   // Cardano amounts are integers in lovelace, and 1 ADA is 1,000,000 lovelace.
-  const lovelace = Math.round(ada * 1e6);
+  const lovelace = adaToLovelace(ada);
 
   // A native asset is identified as policyId + assetName in hex, no separator.
   const policyId = '86a9c2c1cf0e1b3b7d5e6c1b9f3f0f2b1c8a4b1a2c3d4e5f6a7b8c9d';
-  const hex = [...new TextEncoder().encode(assetName)]
-    .map((b) => b.toString(16).padStart(2, '0'))
-    .join('');
-  const unit = policyId + hex;
+  const unit = assetUnit(policyId, assetName);
 
   // The prefix tells you the network, and sending to the wrong one is the classic mistake.
-  const network = address.startsWith('addr_test1')
-    ? 'preview / preprod testnet'
-    : address.startsWith('addr1')
-      ? 'mainnet'
-      : 'not a Cardano address';
+  const { prefix, network } = inspectAddress(address);
+  const label =
+    network === 'testnet' && prefix.startsWith('addr_test')
+      ? 'preview / preprod testnet'
+      : network === 'mainnet' && prefix.startsWith('addr')
+        ? 'mainnet'
+        : 'not a Cardano address';
 
-  const ok = network !== 'not a Cardano address';
+  const ok = label !== 'not a Cardano address';
 
   return (
     <div style={{ fontFamily: 'inherit', fontSize: 14, lineHeight: 1.6 }}>
@@ -263,7 +263,7 @@ function PreflightCalculator() {
           <tr>
             <td style={{ padding: '2px 12px 2px 0' }}>network</td>
             <td style={{ color: ok ? '#0a7c42' : '#c13a0b', fontWeight: 600 }}>
-              {network}
+              {label}
             </td>
           </tr>
         </tbody>
