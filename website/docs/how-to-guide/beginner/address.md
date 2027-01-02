@@ -46,3 +46,7 @@ See the three parts of a real address without installing anything. The example b
 
 - **Run** opens [GameChanger Wallet](https://wallet.gamechanger.finance/) in a popup and shows the decoded address when it returns.
 - **Output** turns the script into a ready-to-use HTML, React or Express dApp.
+
+## Reading a real address
+
+When you have an address in front of you, the header becomes the first few characters after `1`. [Numbers and Identifiers](numbers-and-identifiers.md) has a block you can paste one into: it reports the network and the credential kind, and it explains why an enterprise address cannot earn rewards.
